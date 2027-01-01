@@ -5,9 +5,9 @@ const questions=[];
 const modes=[
 {field:0,stem:(t,c)=>"Which concept in "+t+" is described by this statement? "+c[1]},
 {field:1,stem:(t,c)=>"Which statement best characterises "+c[0]+" in "+t+"?"},
-{field:2,stem:(t,c)=>"What chemical process most directly accounts for "+c[0]+"?"},
-{field:3,stem:(t,c)=>"Which situation is a direct application of "+c[0]+"?"},
-{field:4,stem:(t,c)=>"Which observation would best support the expected behaviour of "+c[0]+"?"},
+{field:2,stem:(t,c)=>"What chemical process most directly accounts for "+c[0]+" in "+t+"?"},
+{field:3,stem:(t,c)=>"Which situation is a direct application of "+c[0]+" in "+t+"?"},
+{field:4,stem:(t,c)=>"Which observation would best support the expected behaviour of "+c[0]+" in "+t+"?"},
 {field:5,stem:(t,c)=>"Which limitation is important when interpreting "+c[0]+" in "+t+"?"}
 ];let seq=0;
 for(const [topic,cards] of Object.entries(bank))for(let i=0;i<cards.length;i++)for(let m=0;m<modes.length;m++){const card=cards[i],field=modes[m].field,correct=card[field],distractors=[1,2,3,4].map(n=>cards[(i+n)%cards.length][field]).filter(x=>x!==correct).slice(0,3),opts=[correct,...distractors],shift=(i*2+m)%4,ordered=opts.map((_,j)=>opts[(j+shift)%4]);const answer=m===0?"This description identifies "+card[0]+". "+card[1]:"The correct interpretation is: "+correct+" "+(m===1?card[2]:m===2?card[1]:m===3?card[1]:m===4?card[2]:card[1]);questions.push({id:"theory46-"+String(++seq).padStart(4,"0"),question:modes[m].stem(topic,card),topic,level:"Undergraduate",type:"MCQ",difficulty:m>=4?"Advanced":"Medium",answer,origin:"ChemAtlas theory-focused original practice",options:ordered,correctIndex:ordered.indexOf(correct)});}
