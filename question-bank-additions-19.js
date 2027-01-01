@@ -563,7 +563,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1672",
-    "question": "What is the molecular-orbital bond order of O₂⁺ in the standard second-period diatomic MO model?",
+    "question": "What is the molecular-orbital bond order of the dioxygen molecular cation (O₂⁺) in the standard second-period diatomic MO model?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -580,7 +580,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1673",
-    "question": "What is the molecular-orbital bond order of O₂ in the standard second-period diatomic MO model?",
+    "question": "What is the molecular-orbital bond order of neutral dioxygen (O₂) the standard second-period diatomic MO model?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -597,7 +597,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1674",
-    "question": "What is the molecular-orbital bond order of O₂⁻ in the standard second-period diatomic MO model?",
+    "question": "What is the molecular-orbital bond order of the superoxide ion (O₂⁻) in the standard second-period diatomic MO model?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -614,7 +614,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1675",
-    "question": "What is the molecular-orbital bond order of O₂²⁻ in the standard second-period diatomic MO model?",
+    "question": "What is the molecular-orbital bond order of the peroxide ion (O₂²⁻) in the standard second-period diatomic MO model?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -648,7 +648,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1677",
-    "question": "What is the molecular-orbital bond order of N₂⁺ in the standard second-period diatomic MO model?",
+    "question": "What is the molecular-orbital bond order of the nitrogen molecular cation (N₂⁺) in the standard second-period diatomic MO model?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -665,7 +665,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1678",
-    "question": "What is the molecular-orbital bond order of N₂⁻ in the standard second-period diatomic MO model?",
+    "question": "What is the molecular-orbital bond order of the nitrogen molecular anion (N₂⁻) in the standard second-period diatomic MO model?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -750,7 +750,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1683",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of O₂?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral dioxygen (O₂)?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -767,7 +767,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1684",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of N₂?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral dinitrogen (N₂)?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -835,7 +835,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1688",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of O₂⁺?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral dioxygen (O₂)⁺?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -852,7 +852,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1689",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of O₂⁻?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral dioxygen (O₂)⁻?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -886,7 +886,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1691",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of NO?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral nitric oxide (NO)?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -920,7 +920,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1693",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of NO⁺?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of the nitrosonium ion (NO⁺)?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
