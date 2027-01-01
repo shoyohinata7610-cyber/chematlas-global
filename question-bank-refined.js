@@ -18,43 +18,43 @@ const stemBuilders = [
     (t,c)=>"In "+t+", a student writes: “"+c[1]+"” Which specialist term names this idea?",
     (t,c)=>"A glossary entry for "+t+" reads: “"+c[1]+"” Which concept is being defined?",
     (t,c)=>"Which named idea in "+t+" best matches the following description: “"+c[1]+"”?",
-    (t,c)=>"A report uses the description “"+c[1]+"” Which concept should appear in its heading?",
+    (t,c)=>"A report on "+t+" uses the description “"+c[1]+"” Which concept should appear in its heading?",
     (t,c)=>"Match this explanation to the correct term from "+t+": “"+c[1]+"”"
   ],
   [
-    (t,c)=>"What chemical or physical process explains how "+c[0]+" works?",
-    (t,c)=>"A researcher is explaining "+c[0]+". Which mechanism is consistent with the accepted model?",
-    (t,c)=>"Which account describes the underlying process responsible for "+c[0]+"?",
-    (t,c)=>"To explain "+c[0]+" at the molecular or process level, which statement should be used?",
-    (t,c)=>"Which mechanism links the structure or conditions to the behaviour called "+c[0]+"?"
+    (t,c)=>"What chemical or physical process explains how "+c[0]+" works in "+t+"?",
+    (t,c)=>"A researcher is explaining "+c[0]+" in "+t+". Which mechanism is consistent with the accepted model?",
+    (t,c)=>"Which account describes the underlying process responsible for "+c[0]+" in "+t+"?",
+    (t,c)=>"In "+t+", which statement explains the process behind "+c[0]+"?",
+    (t,c)=>"Which mechanism links the structure or conditions in "+t+" to the behaviour called "+c[0]+"?"
   ],
   [
-    (t,c)=>"A team is planning this task: "+c[3]+" Which concept from "+t+" is most directly relevant?",
-    (t,c)=>"Which research problem would make the most direct use of "+c[0]+"?",
-    (t,c)=>"An engineer or chemist needs to do the following: "+c[3]+" Which idea should guide the work?",
-    (t,c)=>"Where would "+c[0]+" provide the most useful framework?",
-    (t,c)=>"Which of these investigations is a practical application of "+c[0]+"?"
+    (t,c)=>"A team in "+t+" is planning this task: "+c[3]+" Which concept is most directly relevant?",
+    (t,c)=>"Which research problem in "+t+" would make the most direct use of "+c[0]+"?",
+    (t,c)=>"A chemist working in "+t+" needs to do the following: "+c[3]+" Which idea should guide the work?",
+    (t,c)=>"Where would "+c[0]+" provide the most useful framework in "+t+"?",
+    (t,c)=>"Which investigation is a practical application of "+c[0]+" in "+t+"?"
   ],
   [
-    (t,c)=>"Which observation would provide the strongest evidence for "+c[0]+"?",
-    (t,c)=>"A laboratory needs to test whether "+c[0]+" is occurring. Which result is most informative?",
-    (t,c)=>"Which measurement would best support the proposed interpretation of "+c[0]+"?",
-    (t,c)=>"A student claims that "+c[0]+" explains the result. Which finding would support that claim?",
-    (t,c)=>"Which experimental outcome is most consistent with the expected behaviour of "+c[0]+"?"
+    (t,c)=>"Which observation would provide the strongest evidence for "+c[0]+" in "+t+"?",
+    (t,c)=>"A laboratory studying "+t+" needs to test whether "+c[0]+" is occurring. Which result is most informative?",
+    (t,c)=>"Which measurement would best support the proposed interpretation of "+c[0]+" in "+t+"?",
+    (t,c)=>"A student claims that "+c[0]+" explains a result in "+t+". Which finding would support that claim?",
+    (t,c)=>"Which experimental outcome is most consistent with the expected behaviour of "+c[0]+" in "+t+"?"
   ],
   [
-    (t,c)=>"A report uses "+c[0]+" to interpret its results. Which limitation should be stated?",
-    (t,c)=>"Before generalising a conclusion about "+c[0]+", what important caution must be considered?",
-    (t,c)=>"Which statement prevents an overconfident interpretation of "+c[0]+"?",
-    (t,c)=>"A student says the evidence proves "+c[0]+" in every situation. Which caveat corrects this claim?",
-    (t,c)=>"What is the most important boundary on how "+c[0]+" should be interpreted?"
+    (t,c)=>"A report in "+t+" uses "+c[0]+" to interpret its results. Which limitation should be stated?",
+    (t,c)=>"Before generalising a conclusion about "+c[0]+" in "+t+", what important caution must be considered?",
+    (t,c)=>"Which statement prevents an overconfident interpretation of "+c[0]+" in "+t+"?",
+    (t,c)=>"A student says the evidence proves "+c[0]+" in every "+t+" situation. Which caveat corrects this claim?",
+    (t,c)=>"What is the most important boundary on how "+c[0]+" should be interpreted in "+t+"?"
   ],
   [
-    (t,c)=>"A team investigates "+c[0]+". Which conclusion best links its mechanism, evidence and main limitation?",
-    (t,c)=>"Which option gives the most scientifically defensible account of "+c[0]+"?",
-    (t,c)=>"A researcher must connect theory to an experiment about "+c[0]+". Which chain of reasoning is strongest?",
-    (t,c)=>"Which interpretation combines the process, a suitable test and the caution relevant to "+c[0]+"?",
-    (t,c)=>"After reviewing the mechanism and the evidence for "+c[0]+", which conclusion should a careful scientist defend?"
+    (t,c)=>"A team investigates "+c[0]+" in "+t+". Which conclusion best links its mechanism, evidence and main limitation?",
+    (t,c)=>"Which option gives the most scientifically defensible account of "+c[0]+" in "+t+"?",
+    (t,c)=>"A researcher must connect theory to an experiment about "+c[0]+" in "+t+". Which chain of reasoning is strongest?",
+    (t,c)=>"Which interpretation combines the process, a suitable test and the caution relevant to "+c[0]+" in "+t+"?",
+    (t,c)=>"After reviewing the mechanism and the evidence for "+c[0]+" in "+t+", which conclusion should a careful scientist defend?"
   ]
 ];
 function uniqueDistractors(cards, correctIndex, field, count) {
