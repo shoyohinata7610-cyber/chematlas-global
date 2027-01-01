@@ -937,7 +937,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2350",
-    "question": "What are the units of the rate constant for an overall 0th-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 0th-order reaction when concentration is in mol L⁻¹ and time is measured in seconds?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -954,7 +954,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2351",
-    "question": "What are the units of the rate constant for an overall 1st-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 1st-order reaction when concentration is in mol L⁻¹ and time is measured in seconds?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -971,7 +971,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2352",
-    "question": "What are the units of the rate constant for an overall 2nd-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 2nd-order reaction when concentration is in mol L⁻¹ and time is measured in seconds?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -988,7 +988,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2353",
-    "question": "What are the units of the rate constant for an overall 3rd-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 3rd-order reaction when concentration is in mol L⁻¹ and time is measured in seconds?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1005,7 +1005,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2354",
-    "question": "What are the units of the rate constant for an overall 0th-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 0th-order reaction when concentration is in mol L⁻¹ and time is measured in minutes?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1022,7 +1022,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2355",
-    "question": "What are the units of the rate constant for an overall 1st-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 1st-order reaction when concentration is in mol L⁻¹ and time is measured in minutes?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1039,7 +1039,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2356",
-    "question": "What are the units of the rate constant for an overall 2nd-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 2nd-order reaction when concentration is in mol L⁻¹ and time is measured in minutes?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1056,7 +1056,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2357",
-    "question": "What are the units of the rate constant for an overall 3rd-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 3rd-order reaction when concentration is in mol L⁻¹ and time is measured in minutes?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1073,7 +1073,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2358",
-    "question": "What are the units of the rate constant for an overall 0th-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 0th-order reaction when concentration is in mol L⁻¹ and time is measured in hours?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1090,7 +1090,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2359",
-    "question": "What are the units of the rate constant for an overall 1st-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 1st-order reaction when concentration is in mol L⁻¹ and time is measured in hours?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1107,7 +1107,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2360",
-    "question": "What are the units of the rate constant for an overall 2nd-order reaction when concentration is in mol L⁻¹ and time is in the unit shown?",
+    "question": "What are the units of the rate constant for an overall 2nd-order reaction when concentration is in mol L⁻¹ and time is measured in hours?",
     "topic": "Chemical kinetics",
     "level": "Higher secondary",
     "type": "MCQ",
