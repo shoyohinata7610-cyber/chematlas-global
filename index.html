@@ -66,7 +66,7 @@ userQuestions = userQuestions.map((q,i)=>{
   const correct = String(q.answer||"Your saved answer").split(/(?<=[.!?])\s+/)[0].slice(0,180);
   return {...q, options:[correct||"Your saved answer","A definition from another chemistry topic","A different chemical quantity","None of these options"], correctIndex:0};
 });
-let allQuestions = initialQuestions.concat(extraQuestions,userQuestions);
+let allQuestions = initialQuestions.concat(userQuestions);
 let saved = safeRead("chematlas_saved_v2", []);
 if (!Array.isArray(saved)) saved = [];
 let currentPage = 1;
@@ -238,7 +238,7 @@ $("addForm").addEventListener("submit",e=>{
   const f = new FormData(e.currentTarget);
   const q = {id:"user-"+Date.now()+"-"+Math.random().toString(36).slice(2,7),question:String(f.get("question")).trim(),options:[String(f.get("optionA")).trim(),String(f.get("optionB")).trim(),String(f.get("optionC")).trim(),String(f.get("optionD")).trim()],correctIndex:Number(f.get("correctIndex")),answer:String(f.get("answer")).trim(),topic:String(f.get("topic")),level:String(f.get("level")),type:String(f.get("type")),difficulty:String(f.get("difficulty")),origin:"User contribution"};
   if (!q.question || !q.answer) return;
-  userQuestions.unshift(q); allQuestions = initialQuestions.concat(extraQuestions,userQuestions); storeLocal(); e.currentTarget.reset(); currentPage=1; $("search").value=""; $("topicFilter").value=""; $("level").value=""; $("difficulty").value=""; savedFilter=false; $("savedOnly").textContent="☆ Saved only"; renderQuestions(); showView("questions");
+  userQuestions.unshift(q); allQuestions = initialQuestions.concat(userQuestions); storeLocal(); e.currentTarget.reset(); currentPage=1; $("search").value=""; $("topicFilter").value=""; $("level").value=""; $("difficulty").value=""; savedFilter=false; $("savedOnly").textContent="☆ Saved only"; renderQuestions(); showView("questions");
 });
 renderDomains(); renderCurricula(); renderQuestions(); updateStats();
 </script></body></html>
