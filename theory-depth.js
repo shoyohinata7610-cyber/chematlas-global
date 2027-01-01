@@ -30,24 +30,26 @@ function sourceSet(topic){
 }
 function sectionFromCard(card,index){
   const [name,definition,mechanism,application,evidence,limitation]=card;
+  const prompts=[
+    "Concept distinction: "+name+" means "+definition+" Explain which feature distinguishes it from a neighbouring concept, then connect that feature to the mechanism.",
+    "Mechanism prediction: "+mechanism+" Predict one observable consequence and identify a condition that should be held constant for a fair comparison.",
+    "Application analysis: "+application+" Identify the role of "+name+", then explain what could change if the underlying mechanism were weakened or absent.",
+    "Evidence design: "+evidence+" Name a suitable control or reference comparison and explain why this measurement is informative.",
+    "Limits and alternatives: "+limitation+" State a cautious conclusion and identify an alternative explanation that should be ruled out."
+  ];
+  const patterns=[
+    "Term → defining feature → contrast with a related term → mechanism.",
+    "Starting conditions → mechanism → predicted change → measurement.",
+    "Problem → relevant concept → role of the mechanism → practical consequence.",
+    "Claim → observable prediction → suitable control → evidence-based conclusion.",
+    "Observed result → known limitation → alternative explanation → qualified conclusion."
+  ];
   return {
     title:(index+1)+". "+name,
-    body:[
-      definition,
-      "How the idea works: "+mechanism,
-      "Why chemists use it: "+application,
-      "How the claim can be tested: "+evidence,
-      "Where the model can fail or need qualification: "+limitation
-    ].join("\n\n"),
-    points:[
-      "Start with the definition: "+definition,
-      "Follow the cause-and-effect link: "+mechanism,
-      "Connect the concept to a real task: "+application,
-      "Ask what measurement would distinguish the claim: "+evidence,
-      "State the boundary before drawing a broad conclusion: "+limitation
-    ],
-    reasoning:"Definition → mechanism → expected application → observable evidence → limitation. Keep these five stages separate when writing an explanation.",
-    example:"Suppose a laboratory or research team is working on this problem: "+application+" First state exactly what the concept means. Then use the mechanism above to predict what should happen. Choose the evidence listed here, compare it with a suitable control, and finally check the stated limitation before accepting the explanation."
+    body:[definition,"Mechanism and cause: "+mechanism,"Where the concept is useful: "+application,"Evidence chemists can look for: "+evidence,"Scope and limitation: "+limitation].join("\n\n"),
+    points:["Definition: "+definition,"Mechanism: "+mechanism,"Application: "+application,"Evidence: "+evidence,"Limitation: "+limitation],
+    reasoning:patterns[index%patterns.length],
+    example:prompts[index%prompts.length]
   };
 }
 function lessonFromCards(topic,cards){
