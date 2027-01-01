@@ -1197,234 +1197,234 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 1 × 1.86 × 0.10 = 0.19 K.",
+    "answer": "ΔTf = iKfm = 1 × 1.86 × 0.10 = 0.186 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.19 K",
-      "0.29 K",
-      "0.09 K",
-      "0.39 K"
+      "0.186 K",
+      "0.130 K",
+      "0.242 K",
+      "0.316 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2454",
-    "question": "A non-volatile solute is 0.20 mol kg⁻¹ in a solvent with Kf = 5.12 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
+    "question": "A non-volatile solute is 0.15 mol kg⁻¹ in a solvent with Kf = 5.12 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 2 × 5.12 × 0.20 = 2.05 K.",
+    "answer": "ΔTf = iKfm = 2 × 5.12 × 0.15 = 1.536 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "2.05 K",
-      "2.42 K",
-      "1.68 K",
-      "2.79 K"
+      "1.536 K",
+      "1.075 K",
+      "1.997 K",
+      "2.611 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2455",
-    "question": "A non-volatile solute is 0.30 mol kg⁻¹ in a solvent with Kf = 3.90 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
-    "topic": "Solutions",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 1 × 3.90 × 0.30 = 1.17 K.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "1.17 K",
-      "1.38 K",
-      "0.96 K",
-      "1.59 K"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2456",
-    "question": "A non-volatile solute is 0.40 mol kg⁻¹ in a solvent with Kf = 1.99 K kg mol⁻¹. If its van't Hoff factor is 3, what is the freezing-point depression?",
-    "topic": "Solutions",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 3 × 1.99 × 0.40 = 2.39 K.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "2.39 K",
-      "2.82 K",
-      "1.96 K",
-      "3.25 K"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2457",
-    "question": "A non-volatile solute is 0.50 mol kg⁻¹ in a solvent with Kf = 1.86 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
-    "topic": "Solutions",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 2 × 1.86 × 0.50 = 1.86 K.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "1.86 K",
-      "2.19 K",
-      "1.53 K",
-      "2.53 K"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2458",
-    "question": "A non-volatile solute is 0.60 mol kg⁻¹ in a solvent with Kf = 4.68 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
-    "topic": "Solutions",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 1 × 4.68 × 0.60 = 2.81 K.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "2.81 K",
-      "3.32 K",
-      "2.30 K",
-      "3.82 K"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2459",
-    "question": "A non-volatile solute is 0.70 mol kg⁻¹ in a solvent with Kf = 2.53 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
-    "topic": "Solutions",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 2 × 2.53 × 0.70 = 3.54 K.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "3.54 K",
-      "4.18 K",
-      "2.90 K",
-      "4.81 K"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2460",
-    "question": "A non-volatile solute is 0.10 mol kg⁻¹ in a solvent with Kf = 1.86 K kg mol⁻¹. If its van't Hoff factor is 3, what is the freezing-point depression?",
-    "topic": "Solutions",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 3 × 1.86 × 0.10 = 0.56 K.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "0.56 K",
-      "0.66 K",
-      "0.46 K",
-      "0.76 K"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2461",
     "question": "A non-volatile solute is 0.20 mol kg⁻¹ in a solvent with Kf = 3.90 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 1 × 3.90 × 0.20 = 0.78 K.",
+    "answer": "ΔTf = iKfm = 1 × 3.90 × 0.20 = 0.780 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.78 K",
-      "0.92 K",
-      "0.64 K",
-      "1.06 K"
+      "0.780 K",
+      "0.546 K",
+      "1.014 K",
+      "1.326 K"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "global-2456",
+    "question": "A non-volatile solute is 0.25 mol kg⁻¹ in a solvent with Kf = 1.99 K kg mol⁻¹. If its van't Hoff factor is 3, what is the freezing-point depression?",
+    "topic": "Solutions",
+    "level": "Higher secondary",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "answer": "ΔTf = iKfm = 3 × 1.99 × 0.25 = 1.492 K.",
+    "origin": "ChemAtlas original practice — batch 1",
+    "options": [
+      "1.492 K",
+      "1.045 K",
+      "1.940 K",
+      "2.537 K"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "global-2457",
+    "question": "A non-volatile solute is 0.30 mol kg⁻¹ in a solvent with Kf = 1.86 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
+    "topic": "Solutions",
+    "level": "Higher secondary",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "answer": "ΔTf = iKfm = 2 × 1.86 × 0.30 = 1.116 K.",
+    "origin": "ChemAtlas original practice — batch 1",
+    "options": [
+      "1.116 K",
+      "0.781 K",
+      "1.451 K",
+      "1.897 K"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "global-2458",
+    "question": "A non-volatile solute is 0.35 mol kg⁻¹ in a solvent with Kf = 4.68 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
+    "topic": "Solutions",
+    "level": "Higher secondary",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "answer": "ΔTf = iKfm = 1 × 4.68 × 0.35 = 1.638 K.",
+    "origin": "ChemAtlas original practice — batch 1",
+    "options": [
+      "1.638 K",
+      "1.147 K",
+      "2.129 K",
+      "2.785 K"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "global-2459",
+    "question": "A non-volatile solute is 0.40 mol kg⁻¹ in a solvent with Kf = 2.53 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
+    "topic": "Solutions",
+    "level": "Higher secondary",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "answer": "ΔTf = iKfm = 2 × 2.53 × 0.40 = 2.024 K.",
+    "origin": "ChemAtlas original practice — batch 1",
+    "options": [
+      "2.024 K",
+      "1.417 K",
+      "2.631 K",
+      "3.441 K"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "global-2460",
+    "question": "A non-volatile solute is 0.45 mol kg⁻¹ in a solvent with Kf = 1.86 K kg mol⁻¹. If its van't Hoff factor is 3, what is the freezing-point depression?",
+    "topic": "Solutions",
+    "level": "Higher secondary",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "answer": "ΔTf = iKfm = 3 × 1.86 × 0.45 = 2.511 K.",
+    "origin": "ChemAtlas original practice — batch 1",
+    "options": [
+      "2.511 K",
+      "1.758 K",
+      "3.264 K",
+      "4.269 K"
+    ],
+    "correctIndex": 0
+  },
+  {
+    "id": "global-2461",
+    "question": "A non-volatile solute is 0.50 mol kg⁻¹ in a solvent with Kf = 3.90 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
+    "topic": "Solutions",
+    "level": "Higher secondary",
+    "type": "MCQ",
+    "difficulty": "Medium",
+    "answer": "ΔTf = iKfm = 1 × 3.90 × 0.50 = 1.950 K.",
+    "origin": "ChemAtlas original practice — batch 1",
+    "options": [
+      "1.950 K",
+      "1.365 K",
+      "2.535 K",
+      "3.315 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2462",
-    "question": "A non-volatile solute is 0.30 mol kg⁻¹ in a solvent with Kf = 5.12 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
+    "question": "A non-volatile solute is 0.55 mol kg⁻¹ in a solvent with Kf = 5.12 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 2 × 5.12 × 0.30 = 3.07 K.",
+    "answer": "ΔTf = iKfm = 2 × 5.12 × 0.55 = 5.632 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "3.07 K",
-      "3.62 K",
-      "2.52 K",
-      "4.18 K"
+      "5.632 K",
+      "3.942 K",
+      "7.322 K",
+      "9.574 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2463",
-    "question": "A non-volatile solute is 0.40 mol kg⁻¹ in a solvent with Kf = 1.99 K kg mol⁻¹. If its van't Hoff factor is 3, what is the freezing-point depression?",
+    "question": "A non-volatile solute is 0.60 mol kg⁻¹ in a solvent with Kf = 1.99 K kg mol⁻¹. If its van't Hoff factor is 3, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 3 × 1.99 × 0.40 = 2.39 K.",
+    "answer": "ΔTf = iKfm = 3 × 1.99 × 0.60 = 3.582 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "2.39 K",
-      "2.82 K",
-      "1.96 K",
-      "3.25 K"
+      "3.582 K",
+      "2.507 K",
+      "4.657 K",
+      "6.089 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2464",
-    "question": "A non-volatile solute is 0.50 mol kg⁻¹ in a solvent with Kf = 2.53 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
+    "question": "A non-volatile solute is 0.65 mol kg⁻¹ in a solvent with Kf = 2.53 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 1 × 2.53 × 0.50 = 1.26 K.",
+    "answer": "ΔTf = iKfm = 1 × 2.53 × 0.65 = 1.644 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "1.26 K",
-      "1.49 K",
-      "1.03 K",
-      "1.71 K"
+      "1.644 K",
+      "1.151 K",
+      "2.138 K",
+      "2.796 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2465",
-    "question": "A non-volatile solute is 0.60 mol kg⁻¹ in a solvent with Kf = 1.86 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
+    "question": "A non-volatile solute is 0.70 mol kg⁻¹ in a solvent with Kf = 1.86 K kg mol⁻¹. If its van't Hoff factor is 2, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 2 × 1.86 × 0.60 = 2.23 K.",
+    "answer": "ΔTf = iKfm = 2 × 1.86 × 0.70 = 2.604 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "2.23 K",
-      "2.63 K",
-      "1.83 K",
-      "3.03 K"
+      "2.604 K",
+      "1.823 K",
+      "3.385 K",
+      "4.427 K"
     ],
     "correctIndex": 0
   },
   {
     "id": "global-2466",
-    "question": "A non-volatile solute is 0.70 mol kg⁻¹ in a solvent with Kf = 4.68 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
+    "question": "A non-volatile solute is 0.75 mol kg⁻¹ in a solvent with Kf = 4.68 K kg mol⁻¹. If its van't Hoff factor is 1, what is the freezing-point depression?",
     "topic": "Solutions",
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "ΔTf = iKfm = 1 × 4.68 × 0.70 = 3.28 K.",
+    "answer": "ΔTf = iKfm = 1 × 4.68 × 0.75 = 3.510 K.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "3.28 K",
-      "3.87 K",
-      "2.69 K",
-      "4.46 K"
+      "3.510 K",
+      "2.457 K",
+      "4.563 K",
+      "5.967 K"
     ],
     "correctIndex": 0
   },
