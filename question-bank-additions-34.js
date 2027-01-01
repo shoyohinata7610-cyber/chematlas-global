@@ -18,91 +18,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "correctIndex": 0
   },
   {
-    "id": "global-2911",
-    "question": "What is the degree of unsaturation (DBE) of a neutral compound with molecular formula C₆H₁₂?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "DBE = (2C + 2 + N − H − X)/2 = (2×6 + 2 + 0 − 12 − 0)/2 = 1.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "2",
-      "3",
-      "0",
-      "1"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "global-2912",
-    "question": "What is the degree of unsaturation (DBE) of a neutral compound with molecular formula C₅H₈?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "DBE = (2C + 2 + N − H − X)/2 = (2×5 + 2 + 0 − 8 − 0)/2 = 2.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "1",
-      "4",
-      "3",
-      "2"
-    ],
-    "correctIndex": 3
-  },
-  {
-    "id": "global-2913",
-    "question": "What is the degree of unsaturation (DBE) of a neutral compound with molecular formula C₇H₈?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "DBE = (2C + 2 + N − H − X)/2 = (2×7 + 2 + 0 − 8 − 0)/2 = 4.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "5",
-      "4",
-      "6",
-      "3"
-    ],
-    "correctIndex": 1
-  },
-  {
-    "id": "global-2914",
-    "question": "What is the degree of unsaturation (DBE) of a neutral compound with molecular formula C₄H₆?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "DBE = (2C + 2 + N − H − X)/2 = (2×4 + 2 + 0 − 6 − 0)/2 = 2.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "2",
-      "4",
-      "1",
-      "3"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2915",
-    "question": "What is the degree of unsaturation (DBE) of a neutral compound with molecular formula C₃H₄?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "DBE = (2C + 2 + N − H − X)/2 = (2×3 + 2 + 0 − 4 − 0)/2 = 2.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "4",
-      "2",
-      "3",
-      "1"
-    ],
-    "correctIndex": 1
-  },
-  {
     "id": "global-2916",
     "question": "What is the degree of unsaturation (DBE) of a neutral compound with molecular formula C₆H₁₂O?",
     "topic": "Organic foundations",
@@ -1089,23 +1004,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "correctIndex": 1
   },
   {
-    "id": "global-2974",
-    "question": "How is a planar cyclic conjugated system with 4 pi electrons classified under Hückel's rule?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Advanced",
-    "answer": "A planar, fully conjugated 4π-electron system follows the 4n rule and is antiaromatic.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "aromatic under the 4n+2 rule",
-      "necessarily non-cyclic",
-      "saturated",
-      "antiaromatic"
-    ],
-    "correctIndex": 3
-  },
-  {
     "id": "global-2975",
     "question": "How is a cyclic conjugated system that is not planar classified under Hückel's rule?",
     "topic": "Organic foundations",
@@ -1189,40 +1087,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
       "aromatic"
     ],
     "correctIndex": 2
-  },
-  {
-    "id": "global-2980",
-    "question": "How is a planar cyclic conjugated system with 10 pi electrons classified under Hückel's rule?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Advanced",
-    "answer": "Ten π electrons satisfy 4n+2 with n = 2.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "aromatic",
-      "saturated",
-      "non-aromatic because 10 is even",
-      "antiaromatic"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-2981",
-    "question": "How is a planar cyclic conjugated system with 8 pi electrons classified under Hückel's rule?",
-    "topic": "Organic foundations",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Advanced",
-    "answer": "Eight π electrons follow 4n with n = 2, so a planar fully conjugated ring is antiaromatic.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "saturated",
-      "non-cyclic",
-      "aromatic",
-      "antiaromatic"
-    ],
-    "correctIndex": 3
   }
 ]
 );
