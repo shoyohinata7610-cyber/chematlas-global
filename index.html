@@ -268,7 +268,7 @@ function exportLocalQuestions() {
   const url = URL.createObjectURL(blob);
   const link = document.createElement("a");
   link.href = url; link.download = "chematlas-local-contributions.json";
-  document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+  document.body.appendChild(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000);
   setSubmitFeedback("Export created. Keep this JSON file as a backup of your local contributions and review archive.",false);
 }
 let currentTheoryTopic = "Atomic structure";
