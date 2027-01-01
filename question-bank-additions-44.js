@@ -5,9 +5,9 @@ const questions=[];
 const modes=[
 {field:0,stem:(t,c)=>"Which concept in "+t+" is described by this statement? "+c[1]},
 {field:1,stem:(t,c)=>"Which statement best characterises "+c[0]+" in "+t+"?"},
-{field:2,stem:(t,c)=>"What chemical process most directly accounts for "+c[0]+"?"},
-{field:3,stem:(t,c)=>"Which situation is a direct application of "+c[0]+"?"},
-{field:4,stem:(t,c)=>"Which observation would best support the expected behaviour of "+c[0]+"?"},
+{field:2,stem:(t,c)=>"What chemical process most directly accounts for "+c[0]+" in "+t+"?"},
+{field:3,stem:(t,c)=>"Which situation is a direct application of "+c[0]+" in "+t+"?"},
+{field:4,stem:(t,c)=>"Which observation would best support the expected behaviour of "+c[0]+" in "+t+"?"},
 {field:5,stem:(t,c)=>"Which limitation is important when interpreting "+c[0]+" in "+t+"?"}
 ];
 let seq=0;
