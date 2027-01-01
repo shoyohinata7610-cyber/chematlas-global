@@ -835,7 +835,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1688",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral dioxygen (O₂)⁺?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of the dioxygen molecular cation (O₂⁺)?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -852,7 +852,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-1689",
-    "question": "According to molecular-orbital theory, what is the magnetic behaviour of neutral dioxygen (O₂)⁻?",
+    "question": "According to molecular-orbital theory, what is the magnetic behaviour of the superoxide ion (O₂⁻)?",
     "topic": "Chemical bonding",
     "level": "Higher secondary",
     "type": "MCQ",
