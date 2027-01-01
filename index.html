@@ -7,6 +7,7 @@
 @media(max-width:900px){.shell{grid-template-columns:1fr}.side{height:auto;position:relative;padding:12px}.brand{padding:0 6px 10px}.nav{display:flex;overflow:auto;gap:3px}.navlabel,.sidefoot{display:none}.nav button{white-space:nowrap;width:auto;padding:9px}.main{padding:20px 15px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:580px){.grid,.question-list{grid-template-columns:1fr}.formgrid{grid-template-columns:1fr}.formgrid .wide{grid-column:auto}.top{align-items:start;flex-direction:column}.pill{white-space:normal}.stats{gap:8px}.stat{padding:13px}.stat b{font-size:22px}.field{width:100%}.toolbar .quiet{width:100%}}
 
+.lesson-reasoning,.lesson-section-example{margin-top:12px;padding:12px 14px;border-left:3px solid var(--cyan);background:rgba(75,180,200,.07);border-radius:0 9px 9px 0}.lesson-reasoning p,.lesson-section-example p{margin:5px 0 0;line-height:1.7;color:var(--muted)}.lesson-sources{border-top:1px solid var(--line,#294258);padding:18px 0}.lesson-sources ul{padding-left:20px;display:grid;gap:11px}.lesson-sources li{color:var(--muted)}.lesson-sources a{color:var(--cyan);font-weight:650}.lesson-sources span{display:block;font-size:12px;margin-top:2px}.lesson-sources p{color:var(--muted);font-size:12px}.option-review{margin-top:12px;padding-top:9px;border-top:1px solid #345268}.option-review summary{cursor:pointer;font-weight:650}.option-review ul{padding-left:20px;line-height:1.6}.answer-explanation{margin-top:10px;line-height:1.7}.lesson-section>p{margin:0 0 10px;color:var(--text);line-height:1.8;font-size:14px}
 /* Theory / Learn area */
 .theory-layout{display:grid;grid-template-columns:minmax(220px,285px) minmax(0,1fr);gap:16px;align-items:start;margin-top:14px}
 .theory-side{padding:16px;position:sticky;top:16px;max-height:calc(100vh - 36px);overflow:auto}
@@ -237,8 +238,14 @@ function renderTheoryLesson(topic) {
   currentTheoryTopic=lesson.topic;activeTheoryLesson=lesson;theoryCheckAnswered=false;
   renderTheoryNav();
   const objectives=lesson.objectives.map(x=>'<li>'+escapeHTML(x)+'</li>').join("");
-  const sections=lesson.sections.map(section=>'<section class="lesson-section"><h4>'+escapeHTML(section.title)+'</h4><p>'+escapeHTML(section.body)+'</p><ul>'+section.points.map(x=>'<li>'+escapeHTML(x)+'</li>').join("")+'</ul></section>').join("");
-  const formulas=lesson.formulas.map(x=>'<div class="lesson-formula"><strong>'+escapeHTML(x.name)+'</strong><code>'+escapeHTML(x.expression)+'</code><small>'+escapeHTML(x.note)+'</small></div>').join("");
+  const sections=lesson.sections.map(section=>{
+    const paragraphs=String(section.body||"").split(/\n{2,}/).map(p=>'<p>'+escapeHTML(p)+'</p>').join("");
+    const points=(section.points||[]).map(x=>'<li>'+escapeHTML(x)+'</li>').join("");
+    const reasoning=section.reasoning?'<div class="lesson-reasoning"><strong>Reasoning pattern</strong><p>'+escapeHTML(section.reasoning)+'</p></div>':"";
+    const example=section.example?'<div class="lesson-section-example"><strong>Apply the idea</strong><p>'+escapeHTML(section.example)+'</p></div>':"";
+    return '<section class="lesson-section"><h4>'+escapeHTML(section.title)+'</h4>'+paragraphs+'<ul>'+points+'</ul>'+reasoning+example+'</section>';
+  }).join("");
+  const formulas=(lesson.formulas||[]).map(x=>'<div class="lesson-formula"><strong>'+escapeHTML(x.name)+'</strong><code>'+escapeHTML(x.expression)+'</code><small>'+escapeHTML(x.note)+'</small></div>').join("");
   const steps=lesson.worked.steps.map(x=>'<li>'+escapeHTML(x)+'</li>').join("");
   const mistakes=lesson.mistakes.map(x=>'<li>'+escapeHTML(x)+'</li>').join("");
   const choices=lesson.check.options.map((x,i)=>'<button type="button" class="mcq-choice" data-theory-answer="'+i+'"><span class="mcq-letter">'+optionLetters()[i]+'</span><span>'+escapeHTML(x)+'</span></button>').join("");
@@ -248,9 +255,9 @@ function renderTheoryLesson(topic) {
     '<p class="lesson-intro">'+escapeHTML(lesson.intro)+'</p>'+
     '<div class="lesson-objectives"><h4>What you will learn</h4><ul>'+objectives+'</ul></div>'+
     sections+
-    '<section class="lesson-formulas"><h4>Key equations and relationships</h4><div class="lesson-formula-grid">'+formulas+'</div></section>'+
-    '<section class="lesson-example"><h4>Worked example</h4><p class="example-prompt">'+escapeHTML(lesson.worked.prompt)+'</p><ol>'+steps+'</ol><div class="lesson-result"><strong>Result:</strong> '+escapeHTML(lesson.worked.result)+'</div></section>'+
-    '<section class="lesson-mistakes"><h4>Common mistakes to avoid</h4><ul>'+mistakes+'</ul></section>'+
+    (formulas ? '<section class="lesson-formulas"><h4>Key equations and relationships</h4><div class="lesson-formula-grid">'+formulas+'</div></section>' : '')+
+    '<section class="lesson-example"><h4>Worked scientific reasoning</h4><p class="example-prompt">'+escapeHTML(lesson.worked.prompt)+'</p><ol>'+steps+'</ol><div class="lesson-result"><strong>Conclusion:</strong> '+escapeHTML(lesson.worked.result)+'</div></section>'+
+    '<section class="lesson-mistakes"><h4>Common mistakes to avoid</h4><ul>'+mistakes+'</ul></section>'+    (sourceHtml ? '<section class="lesson-sources"><h4>Sources and further reading</h4><ul>'+sourceHtml+'</ul><p>Use these as further reading and reference checks. The lesson text above is an original explanation, not a reproduced textbook chapter.</p></section>' : '')+
     '<section class="lesson-check"><h4>Check your understanding</h4><p class="check-question">'+escapeHTML(lesson.check.question)+'</p><div id="theoryCheckChoices" class="mcq-choices">'+choices+'</div><div id="theoryCheckFeedback" class="answerbox"></div></section>'+
     '<div class="lesson-footer"><button type="button" class="primary" data-theory-practice="'+escapeHTML(lesson.topic)+'">Practise this topic →</button><button type="button" class="quiet" data-theory-questions="'+escapeHTML(lesson.topic)+'">Browse its questions</button></div>';
 }
@@ -350,7 +357,8 @@ function paintFeedback(containerId,answerId,q,selected) {
   const correct=selected===q.correctIndex;
   const feedback=$(answerId);
   feedback.className="answerbox open"+(correct?"":" wrong");
-  feedback.innerHTML='<strong>'+(correct?"Correct!":"Not quite.")+'</strong> '+(correct?"You chose the right option.":"The correct option is "+optionLetters()[q.correctIndex]+".")+'<p>'+escapeHTML(q.answer||"No explanation is available.")+'</p>';
+  const optionReview=Array.isArray(q.optionExplanations)?'<details class="option-review"><summary>Why each option fits or does not fit</summary><ul>'+q.optionExplanations.map((why,index)=>'<li><strong>'+optionLetters()[index]+'.</strong> '+escapeHTML(why)+'</li>').join("")+'</ul></details>':"";
+  feedback.innerHTML='<strong>'+(correct?"Correct!":"Not quite.")+'</strong> '+(correct?"You chose the right option.":"The correct option is "+optionLetters()[q.correctIndex]+".")+'<div class="answer-explanation">'+escapeHTML(q.answer||"No explanation is available.").replace(/\n/g,"<br>")+'</div>'+optionReview;
 }
 function selectDetailAnswer(index) {
   if(detailAnswered||!activeQuestion)return;
