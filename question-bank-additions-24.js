@@ -154,23 +154,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "correctIndex": 0
   },
   {
-    "id": "global-2108",
-    "question": "What is the oxidation number of S in SO₄²⁻?",
-    "topic": "Redox chemistry",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "Use the usual oxidation numbers for the other atoms and set the total equal to the species charge. This gives S = 6.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "6",
-      "8",
-      "4",
-      "-6"
-    ],
-    "correctIndex": 0
-  },
-  {
     "id": "global-2109",
     "question": "What is the oxidation number of N in NO₂⁻?",
     "topic": "Redox chemistry",
