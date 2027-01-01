@@ -1316,13 +1316,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.004 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.1²/(1−0.1) = 4.444e-3 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.00 M",
-      "0.10 M",
-      "-0.10 M",
-      "0.20 M"
+      "4.444e-3 M",
+      "2.889e-3 M",
+      "6.444e-3 M",
+      "9.778e-3 M"
     ],
     "correctIndex": 0
   },
@@ -1333,13 +1333,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.009 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.15²/(1−0.15) = 1.059e-2 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.01 M",
-      "0.11 M",
-      "-0.09 M",
-      "0.21 M"
+      "1.059e-2 M",
+      "6.882e-3 M",
+      "1.535e-2 M",
+      "2.329e-2 M"
     ],
     "correctIndex": 0
   },
@@ -1350,13 +1350,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.017 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.2²/(1−0.2) = 2.000e-2 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.02 M",
-      "0.12 M",
-      "-0.08 M",
-      "0.22 M"
+      "2.000e-2 M",
+      "1.300e-2 M",
+      "2.900e-2 M",
+      "4.400e-2 M"
     ],
     "correctIndex": 0
   },
@@ -1367,13 +1367,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.027 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.25²/(1−0.25) = 3.333e-2 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.03 M",
-      "0.13 M",
-      "-0.07 M",
-      "0.23 M"
+      "3.333e-2 M",
+      "2.167e-2 M",
+      "4.833e-2 M",
+      "7.333e-2 M"
     ],
     "correctIndex": 0
   },
@@ -1384,13 +1384,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.040 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.3²/(1−0.3) = 5.143e-2 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.04 M",
-      "0.14 M",
-      "-0.06 M",
-      "0.24 M"
+      "5.143e-2 M",
+      "3.343e-2 M",
+      "7.457e-2 M",
+      "1.131e-1 M"
     ],
     "correctIndex": 0
   },
@@ -1401,13 +1401,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.056 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.35²/(1−0.35) = 7.538e-2 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.06 M",
-      "0.16 M",
-      "-0.04 M",
-      "0.26 M"
+      "7.538e-2 M",
+      "4.900e-2 M",
+      "1.093e-1 M",
+      "1.658e-1 M"
     ],
     "correctIndex": 0
   },
@@ -1418,13 +1418,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.076 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.4²/(1−0.4) = 1.067e-1 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.08 M",
-      "0.18 M",
-      "-0.02 M",
-      "0.28 M"
+      "1.067e-1 M",
+      "6.933e-2 M",
+      "1.547e-1 M",
+      "2.347e-1 M"
     ],
     "correctIndex": 0
   },
@@ -1435,13 +1435,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.102 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.45²/(1−0.45) = 1.473e-1 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.10 M",
-      "0.20 M",
-      "0.00 M",
-      "0.30 M"
+      "1.473e-1 M",
+      "9.573e-2 M",
+      "2.135e-1 M",
+      "3.240e-1 M"
     ],
     "correctIndex": 0
   },
@@ -1452,13 +1452,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.133 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.5²/(1−0.5) = 2.000e-1 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.13 M",
-      "0.23 M",
-      "0.03 M",
-      "0.33 M"
+      "2.000e-1 M",
+      "1.300e-1 M",
+      "2.900e-1 M",
+      "4.400e-1 M"
     ],
     "correctIndex": 0
   },
@@ -1469,13 +1469,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.173 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.55²/(1−0.55) = 2.689e-1 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.17 M",
-      "0.27 M",
-      "0.07 M",
-      "0.37 M"
+      "2.689e-1 M",
+      "1.748e-1 M",
+      "3.899e-1 M",
+      "5.916e-1 M"
     ],
     "correctIndex": 0
   },
@@ -1486,13 +1486,13 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "level": "Higher secondary",
     "type": "MCQ",
     "difficulty": "Medium",
-    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 0.225 M.",
+    "answer": "At equilibrium [N₂O₄] = C₀(1−α) and [NO₂] = 2C₀α. Therefore Kc = [NO₂]²/[N₂O₄] = 4C₀α²/(1−α) = 4 × 0.10 × 0.6²/(1−0.6) = 3.600e-1 M.",
     "origin": "ChemAtlas original practice — batch 1",
     "options": [
-      "0.22 M",
-      "0.32 M",
-      "0.12 M",
-      "0.42 M"
+      "3.600e-1 M",
+      "2.340e-1 M",
+      "5.220e-1 M",
+      "7.920e-1 M"
     ],
     "correctIndex": 0
   }
