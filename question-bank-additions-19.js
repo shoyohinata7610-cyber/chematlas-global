@@ -137,23 +137,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "correctIndex": 0
   },
   {
-    "id": "global-1647",
-    "question": "What is the molecular geometry of SF₆?",
-    "topic": "Chemical bonding",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "VSEPR theory counts bonding and lone-pair domains around the central atom in SF₆; the resulting molecular shape is octahedral.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "octahedral",
-      "linear",
-      "trigonal planar",
-      "tetrahedral"
-    ],
-    "correctIndex": 0
-  },
-  {
     "id": "global-1648",
     "question": "What is the molecular geometry of XeF₄?",
     "topic": "Chemical bonding",
@@ -284,23 +267,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "options": [
       "sp²",
       "sp",
-      "sp³",
-      "sp³d"
-    ],
-    "correctIndex": 0
-  },
-  {
-    "id": "global-1656",
-    "question": "In the usual valence-bond model, what hybridisation is assigned to the central atom (or stated carbon atoms) in C₂H₂ (each carbon)?",
-    "topic": "Chemical bonding",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "The electron-domain arrangement used in the standard introductory model for C₂H₂ (each carbon) corresponds to sp hybridisation.",
-    "origin": "ChemAtlas original practice — batch 1",
-    "options": [
-      "sp",
-      "sp²",
       "sp³",
       "sp³d"
     ],
