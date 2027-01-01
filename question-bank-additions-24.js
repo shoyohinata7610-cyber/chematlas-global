@@ -1430,7 +1430,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2183",
-    "question": "Which description correctly matches oxidation?",
+    "question": "Which description correctly matches the electron-transfer meaning of oxidation?",
     "topic": "Redox chemistry",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1447,7 +1447,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2184",
-    "question": "Which description correctly matches reduction?",
+    "question": "Which description correctly matches the electron-transfer meaning of reduction?",
     "topic": "Redox chemistry",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1464,7 +1464,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2185",
-    "question": "Which description correctly matches oxidation?",
+    "question": "Which description correctly matches the oxidation-number criterion for oxidation?",
     "topic": "Redox chemistry",
     "level": "Higher secondary",
     "type": "MCQ",
@@ -1481,7 +1481,7 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2186",
-    "question": "Which description correctly matches reduction?",
+    "question": "Which description correctly matches the oxidation-number criterion for reduction?",
     "topic": "Redox chemistry",
     "level": "Higher secondary",
     "type": "MCQ",
