@@ -120,23 +120,6 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
     "correctIndex": 1
   },
   {
-    "id": "global-2702",
-    "question": "What is the oxidation number of Cl in ClO₂?",
-    "topic": "Redox chemistry",
-    "level": "Higher secondary",
-    "type": "MCQ",
-    "difficulty": "Medium",
-    "answer": "Assign standard values to the other atoms and use the overall charge. The oxidation number of Cl is 4.",
-    "origin": "ChemAtlas original practice — batch 2",
-    "options": [
-      "4",
-      "2",
-      "-4",
-      "6"
-    ],
-    "correctIndex": 0
-  },
-  {
     "id": "global-2703",
     "question": "What is the oxidation number of P in H₃PO₄?",
     "topic": "Redox chemistry",
