@@ -55,16 +55,16 @@
 <main class="main"><header class="top"><div><div class="eyebrow">THE GLOBAL CHEMISTRY KNOWLEDGE HUB</div><h1 class="h1" id="pageTitle">Explore the science.</h1><p class="sub">Browse, learn, practise and explore chemistry across levels.</p></div><div class="pill">● Interactive edition · No API key</div></header>
 
 <section class="view show" id="overview"><div class="hero"><div class="eyebrow">WELCOME TO YOUR LAB</div><h2>One question can connect an entire subject.</h2><p>Explore 95 chemistry domains, learn from structured lessons, and practise with explanations. Your saved work stays in this browser.</p><div class="actions"><button class="primary" data-go="theory">Study theory →</button><button class="secondary" data-go="questions">Explore question bank</button><button class="secondary" data-go="practice">Start practice</button></div></div>
-<div class="stats"><div class="stat"><span>Questions in this library</span><b id="statQ">2,887</b></div><div class="stat"><span>Chemistry domains</span><b>95</b></div><div class="stat"><span>Curriculum profiles</span><b>16</b></div><div class="stat"><span>Your saved questions</span><b id="statSaved">0</b></div></div>
+<div class="stats"><div class="stat"><span>Questions in this library</span><b id="statQ">0</b></div><div class="stat"><span>Chemistry domains</span><b>95</b></div><div class="stat"><span>Curriculum profiles</span><b>16</b></div><div class="stat"><span>Your saved questions</span><b id="statSaved">0</b></div></div>
 <div class="sectionhead"><h3>Explore chemistry domains</h3><small>Choose a topic to filter questions</small></div><div class="grid" id="homeDomains"></div></section>
 
 <section class="view" id="theory">
-<div class="sectionhead"><div><h3>Learn chemistry</h3><small>Structured explanations, key equations, worked examples and quick checks.</small></div><span class="tag">20 core lessons</span></div>
+<div class="sectionhead"><div><h3>Learn chemistry</h3><small>Structured explanations, key equations, worked examples and quick checks.</small></div><span class="tag" id="theoryCount">Loading lessons…</span></div>
 <div class="theory-layout">
  <aside class="theory-side card">
   <label for="theorySearch">Find a lesson</label>
   <input class="field" id="theorySearch" placeholder="Search topics or concepts…">
-  <div class="theory-side-note">Core lessons · Secondary to introductory university level</div>
+  <div class="theory-side-note" id="theorySideNote">Core and specialist topics · Secondary through introductory university level</div>
   <div id="theoryTopicList" class="theory-topic-list"></div>
  </aside>
  <article id="theoryContent" class="theory-main card"><div class="empty">Choose a lesson to begin.</div></article>
@@ -72,8 +72,8 @@
 <p class="notice">These are original teaching notes. Use them alongside your prescribed textbook and syllabus; notation and syllabus depth can vary by examination board.</p>
 </section>
 
-<section class="view" id="questions"><div class="sectionhead"><div><h3>Question bank</h3><small>Use these after studying a topic. Repeated numerical templates have been removed.</small></div><span class="tag" id="qCount">2,887 questions</span></div>
-<div class="toolbar"><input class="field searchfield" id="search" placeholder="Search questions, topics or concepts…"><select class="field" id="level"><option value="">All levels</option><option>Secondary</option><option>Higher secondary</option><option>Undergraduate</option></select><select class="field" id="topicFilter"><option value="">All topics</option></select><select class="field" id="difficulty"><option value="">All difficulty</option><option>Easy</option><option>Medium</option><option>Advanced</option></select><button class="quiet" id="savedOnly">☆ Saved only</button></div>
+<section class="view" id="questions"><div class="sectionhead"><div><h3>Question bank</h3><small>Use these after studying a topic. Repeated numerical templates have been removed.</small></div><span class="tag" id="qCount">Loading question bank…</span></div>
+<div class="toolbar"><input class="field searchfield" id="search" placeholder="Search questions, topics or concepts…"><select class="field" id="level"><option value="">All levels</option><option>Secondary</option><option>Higher secondary</option><option>Undergraduate</option></select><select class="field" id="topicFilter"><option value="">All topics</option></select><select class="field" id="difficulty"><option value="">All difficulty</option><option>Easy</option><option>Medium</option><option>Advanced</option></select><button class="quiet" id="savedOnly">☆ Saved only</button></div><p class="notice" id="qualityNotice" role="status" aria-live="polite" hidden></p>
 <div class="question-list" id="questionRows"></div><div class="pager"><button class="quiet" id="prevPage">← Previous</button><span id="pageInfo">Page 1</span><button class="quiet" id="nextPage">Next →</button></div>
 <p class="notice">The library contains original practice MCQs across chemistry domains. Each question has four options and an explanation. These are practice items, not official past-paper questions.</p></section>
 
@@ -85,13 +85,13 @@
 
 <section class="view" id="submit"><div class="sectionhead"><div><h3>Add a chemistry question</h3><small>Add your own question and explanation to this browser's library.</small></div></div><div class="card"><form id="addForm" class="formgrid">
 <label class="wide">Question text<textarea class="field" name="question" required maxlength="1200" placeholder="Enter the chemistry question…"></textarea></label>
-<label>Option A<input class="field" name="optionA" required maxlength="280" placeholder="Choice A"></label><label>Option B<input class="field" name="optionB" required maxlength="280" placeholder="Choice B"></label><label>Option C<input class="field" name="optionC" required maxlength="280" placeholder="Choice C"></label><label>Option D<input class="field" name="optionD" required maxlength="280" placeholder="Choice D"></label><label>Correct option<select class="field" name="correctIndex"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></label><label class="wide">Explanation<textarea class="field" name="answer" required maxlength="1800" placeholder="Explain why the correct option is right…"></textarea></label>
+<label>Option A<input class="field" name="optionA" required maxlength="280" placeholder="Choice A"></label><label>Option B<input class="field" name="optionB" required maxlength="280" placeholder="Choice B"></label><label>Option C<input class="field" name="optionC" required maxlength="280" placeholder="Choice C"></label><label>Option D<input class="field" name="optionD" required maxlength="280" placeholder="Choice D"></label><label>Correct option<select class="field" name="correctIndex"><option value="0">A</option><option value="1">B</option><option value="2">C</option><option value="3">D</option></select></label><label class="wide">Explanation<textarea class="field" name="answer" required minlength="50" maxlength="1800" placeholder="Explain the reasoning behind the correct option (at least 50 characters)…"></textarea></label>
 <label>Primary topic<select class="field" name="topic" id="addTopic"></select></label>
 <label>Study level<select class="field" name="level"><option>Secondary</option><option selected>Higher secondary</option><option>Undergraduate</option></select></label>
 <label>Question type<select class="field" name="type"><option>Conceptual</option><option>Numerical</option><option>Application</option><option>Mixed-topic</option></select></label>
 <label>Difficulty<select class="field" name="difficulty"><option>Easy</option><option selected>Medium</option><option>Advanced</option></select></label>
 <div class="wide"><button class="primary" type="submit">＋ Add to question bank</button></div>
-</form><p class="notice">Questions you add are saved in this browser using local storage. They are not uploaded to a shared cloud database.</p></div></section>
+</form><div class="actions" style="margin-top:12px"><button class="secondary" type="button" id="exportLocalQuestions">Export my local questions (JSON)</button></div><p class="notice" id="submitFeedback" role="status" aria-live="polite">Your contributions are stored in this browser only. Export them to back them up or move them to another device; they are not automatically shared with other users.</p><p class="notice">Incomplete older contributions are kept in a local review archive rather than being converted into MCQs with invented answer choices.</p></div></section>
 <p class="footnote">ChemAtlas Global · Interactive educational prototype · Check calculations and syllabus alignment before exam use.</p>
 </main></div>
 
@@ -172,33 +172,60 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).map(q => {
 });
 const existingExtraQuestions = [{"id":"new-1","question":"Which set of quantum numbers is not allowed for an electron in an atom?","topic":"Atomic structure","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"For a given principal quantum number n, the azimuthal quantum number l can range only from 0 to n − 1. When n = 2, l = 2 is therefore not permitted.","origin":"ChemAtlas original practice","options":["n = 2, l = 1, mₗ = 0, mₛ = +½","n = 2, l = 2, mₗ = 0, mₛ = +½","n = 3, l = 0, mₗ = 0, mₛ = −½","n = 3, l = 2, mₗ = −1, mₛ = +½"],"correctIndex":1},{"id":"new-2","question":"An element has successive ionisation energies with a very large jump after the second electron is removed. Which group is it most likely in?","topic":"Atomic structure","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"The large jump after the second ionisation indicates that two valence electrons were removed; the next electron would come from a stable inner shell. This is characteristic of Group 2.","origin":"ChemAtlas original practice","options":["Group 1","Group 2","Group 13","Group 17"],"correctIndex":1},{"id":"new-3","question":"Which species has the largest bond order according to molecular orbital theory?","topic":"Chemical bonding","level":"Undergraduate","type":"MCQ","difficulty":"Advanced","answer":"Removing an electron from O₂ removes one electron from an antibonding π* orbital, increasing bond order from 2 to 2.5. Adding electrons to that orbital lowers bond order.","origin":"ChemAtlas original practice","options":["O₂⁺","O₂","O₂⁻","O₂²⁻"],"correctIndex":0},{"id":"new-4","question":"Which molecule has a trigonal-pyramidal molecular geometry?","topic":"Chemical bonding","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"Nitrogen in NH₃ has three bonding pairs and one lone pair. The electron-domain geometry is tetrahedral, while the molecular shape is trigonal pyramidal.","origin":"ChemAtlas original practice","options":["BF₃","CO₂","NH₃","BeCl₂"],"correctIndex":2},{"id":"new-5","question":"At the same temperature, which sample has the greatest root-mean-square speed?","topic":"States of matter","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"For gases at the same temperature, uᵣₘₛ = √(3RT/M). The smallest molar mass gives the greatest root-mean-square speed; helium is lightest.","origin":"ChemAtlas original practice","options":["He","Ne","Ar","Kr"],"correctIndex":0},{"id":"new-6","question":"A liquid boils when its vapour pressure becomes equal to which quantity?","topic":"States of matter","level":"Secondary","type":"MCQ","difficulty":"Easy","answer":"Boiling occurs when the liquid's vapour pressure equals the external pressure, allowing vapour bubbles to form throughout the liquid.","origin":"ChemAtlas original practice","options":["Its density","The external pressure","Its surface tension","The pressure of dissolved gas only"],"correctIndex":1},{"id":"new-7","question":"For an ideal gas undergoing an isothermal process, which statement is correct for the change in internal energy?","topic":"Thermodynamics","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"The internal energy of an ideal gas depends only on temperature. In an isothermal process the temperature is constant, so ΔU = 0.","origin":"ChemAtlas original practice","options":["ΔU is positive","ΔU is negative","ΔU is zero","ΔU equals the pressure change"],"correctIndex":2},{"id":"new-8","question":"A reaction has ΔH = +40 kJ mol⁻¹ and ΔS = +100 J mol⁻¹ K⁻¹. Above what temperature is it spontaneous, assuming these values remain constant?","topic":"Thermodynamics","level":"Undergraduate","type":"MCQ","difficulty":"Advanced","answer":"Spontaneity requires ΔG = ΔH − TΔS < 0. Converting ΔS to 0.100 kJ mol⁻¹ K⁻¹ gives T > 40/0.100 = 400 K.","origin":"ChemAtlas original practice","options":["40 K","100 K","400 K","4000 K"],"correctIndex":2},{"id":"new-9","question":"For a reaction at equilibrium, which relationship is always true?","topic":"Chemical equilibrium","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"At equilibrium, the reaction quotient equals the equilibrium constant (Q = K). Forward and reverse reactions continue at equal rates.","origin":"ChemAtlas original practice","options":["Q = 0","Q = K","K = 1","Forward and reverse reactions have stopped"],"correctIndex":1},{"id":"new-10","question":"For N₂O₄(g) ⇌ 2NO₂(g), what happens to the equilibrium position when the volume is decreased at constant temperature?","topic":"Chemical equilibrium","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Decreasing volume raises pressure. Equilibrium shifts to the side with fewer moles of gas, which is the N₂O₄ side.","origin":"ChemAtlas original practice","options":["It shifts towards N₂O₄","It shifts towards NO₂","It does not shift","The equilibrium constant becomes zero"],"correctIndex":0},{"id":"new-11","question":"At 25°C, what is the pOH of a solution with pH 9.4?","topic":"Ionic equilibrium","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"At 25°C, pH + pOH = 14. Therefore pOH = 14.0 − 9.4 = 4.6.","origin":"ChemAtlas original practice","options":["4.6","9.4","14.0","23.4"],"correctIndex":0},{"id":"new-12","question":"Which salt produces a basic aqueous solution due to hydrolysis?","topic":"Ionic equilibrium","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"The acetate ion is the conjugate base of the weak acid ethanoic acid and reacts with water to produce OH⁻, making the solution basic.","origin":"ChemAtlas original practice","options":["NH₄Cl","NaNO₃","CH₃COONa","KCl"],"correctIndex":2},{"id":"new-13","question":"In the reaction Zn + Cu²⁺ → Zn²⁺ + Cu, which species is the reducing agent?","topic":"Redox chemistry","level":"Secondary","type":"MCQ","difficulty":"Easy","answer":"Zinc loses electrons and is oxidised to Zn²⁺. The species that is oxidised causes reduction of the other species, so Zn is the reducing agent.","origin":"ChemAtlas original practice","options":["Cu²⁺","Zn","Zn²⁺","Cu"],"correctIndex":1},{"id":"new-14","question":"In acidic solution, what is the coefficient of H⁺ when the half-reaction MnO₄⁻ → Mn²⁺ is balanced with water and H⁺?","topic":"Redox chemistry","level":"Undergraduate","type":"MCQ","difficulty":"Advanced","answer":"Balancing oxygen with four H₂O gives eight hydrogen atoms on the product side, so eight H⁺ are added to the reactant side. The balanced half-reaction also requires five electrons.","origin":"ChemAtlas original practice","options":["2","4","8","10"],"correctIndex":2},{"id":"new-15","question":"What is the standard potential of the standard hydrogen electrode by convention?","topic":"Electrochemistry","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"The standard hydrogen electrode is assigned a potential of exactly 0.00 V under standard conditions and serves as a reference electrode.","origin":"ChemAtlas original practice","options":["0.00 V","+1.00 V","−1.00 V","+0.76 V"],"correctIndex":0},{"id":"new-16","question":"During electrolysis of molten NaCl, which product forms at the cathode?","topic":"Electrochemistry","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"At the cathode, Na⁺ ions gain electrons: Na⁺ + e⁻ → Na. Because the electrolyte is molten, sodium metal is produced.","origin":"ChemAtlas original practice","options":["Cl₂(g)","Na(l)","O₂(g)","HCl(g)"],"correctIndex":1},{"id":"new-17","question":"For a first-order reaction, doubling the initial reactant concentration changes the half-life how, if temperature is unchanged?","topic":"Chemical kinetics","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"The first-order half-life is t₁/₂ = 0.693/k. It does not depend on initial concentration when the rate constant is unchanged.","origin":"ChemAtlas original practice","options":["It doubles","It halves","It remains unchanged","It becomes four times larger"],"correctIndex":2},{"id":"new-18","question":"A catalyst increases the rate of a reaction primarily by providing what?","topic":"Chemical kinetics","level":"Secondary","type":"MCQ","difficulty":"Easy","answer":"A catalyst provides an alternative reaction pathway with lower activation energy. It does not change the reaction's equilibrium constant or overall thermodynamic changes.","origin":"ChemAtlas original practice","options":["A pathway with lower activation energy","A more positive ΔG°","A higher equilibrium constant","A larger enthalpy change"],"correctIndex":0},{"id":"new-19","question":"What is the molarity of a solution containing 0.25 mol solute in 500 mL of solution?","topic":"Solutions","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"Molarity is moles of solute divided by litres of solution. 0.25 mol / 0.500 L = 0.50 mol L⁻¹.","origin":"ChemAtlas original practice","options":["0.125 M","0.25 M","0.50 M","2.0 M"],"correctIndex":2},{"id":"new-20","question":"Which solution has the highest boiling point, assuming complete dissociation and equal molality?","topic":"Solutions","level":"Undergraduate","type":"MCQ","difficulty":"Advanced","answer":"Boiling-point elevation is proportional to the total number of dissolved particles (i × m). CaCl₂ ideally produces three ions per formula unit, the largest van't Hoff factor listed.","origin":"ChemAtlas original practice","options":["Glucose","NaCl","CaCl₂","Urea"],"correctIndex":2},{"id":"new-21","question":"Which pair are functional-group isomers?","topic":"Organic foundations","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Ethanol and dimethyl ether both have molecular formula C₂H₆O but contain different functional groups: alcohol and ether.","origin":"ChemAtlas original practice","options":["Ethene and ethyne","Ethanol and dimethyl ether","Propane and cyclopropane","Butane and 2-methylpropane"],"correctIndex":1},{"id":"new-22","question":"Which effect best explains why a nearby electron-withdrawing group can increase the acidity of a carboxylic acid?","topic":"Organic foundations","level":"Undergraduate","type":"MCQ","difficulty":"Medium","answer":"An electron-withdrawing substituent stabilises the negatively charged carboxylate conjugate base through the inductive effect, favouring proton loss.","origin":"ChemAtlas original practice","options":["Hyperconjugation","Inductive stabilisation of the conjugate base","Destabilisation of the conjugate base","Increase in molecular mass"],"correctIndex":1},{"id":"new-23","question":"Which reagent is commonly used to distinguish an alkene from an alkane under ordinary test conditions?","topic":"Hydrocarbons","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"An alkene typically decolourises bromine solution by electrophilic addition across its C=C bond; an alkane does not react rapidly under these conditions.","origin":"ChemAtlas original practice","options":["Aqueous bromine","Aqueous sodium chloride","Dilute sodium hydroxide","Copper(II) sulfate solution"],"correctIndex":0},{"id":"new-24","question":"How many sigma and pi bonds are present in one molecule of ethyne, HC≡CH?","topic":"Hydrocarbons","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"The C≡C triple bond contains one σ and two π bonds. Each of the two C–H bonds is a σ bond, giving three σ and two π bonds overall.","origin":"ChemAtlas original practice","options":["2 σ and 2 π","3 σ and 1 π","3 σ and 2 π","4 σ and 1 π"],"correctIndex":2},{"id":"new-25","question":"Which product is formed when propan-2-ol is oxidised under conditions that convert secondary alcohols to carbonyl compounds?","topic":"Functional groups","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Oxidation of a secondary alcohol produces a ketone. Propan-2-ol is therefore oxidised to propanone.","origin":"ChemAtlas original practice","options":["Propanal","Propanone","Propanoic acid","Propene"],"correctIndex":1},{"id":"new-26","question":"Which compound gives a positive iodoform test?","topic":"Functional groups","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Propanone contains the CH₃CO– group and gives the yellow iodoform precipitate with iodine in alkaline solution.","origin":"ChemAtlas original practice","options":["Methanol","Propanal","Propanone","Methanoic acid"],"correctIndex":2},{"id":"new-27","question":"Which substrate generally reacts fastest by an SN2 mechanism with a strong nucleophile in a polar aprotic solvent?","topic":"Reaction mechanisms","level":"Undergraduate","type":"MCQ","difficulty":"Advanced","answer":"SN2 reactions are favoured by low steric hindrance. Among these substrates, the primary 1-bromopropane is least hindered and reacts fastest by SN2.","origin":"ChemAtlas original practice","options":["2-bromo-2-methylpropane","2-bromopropane","1-bromopropane","Neopentyl bromide"],"correctIndex":2},{"id":"new-28","question":"In an E2 elimination, which two events occur in the same concerted step?","topic":"Reaction mechanisms","level":"Undergraduate","type":"MCQ","difficulty":"Medium","answer":"E2 is a concerted bimolecular elimination: a base removes a β-hydrogen as the leaving group departs, forming the alkene in one step.","origin":"ChemAtlas original practice","options":["Carbocation formation, then deprotonation","Proton removal and leaving-group departure","Radical formation and electron transfer","Nucleophile addition and rearrangement"],"correctIndex":1},{"id":"new-29","question":"A molecule has a stereogenic centre but an internal plane of symmetry. What can it be?","topic":"Stereochemistry","level":"Undergraduate","type":"MCQ","difficulty":"Advanced","answer":"A meso compound contains stereogenic centres but is achiral overall because an internal symmetry element makes it superimposable on its mirror image.","origin":"ChemAtlas original practice","options":["A meso compound","A pair of enantiomers only","A constitutional isomer","An achiral alkene with E/Z isomerism"],"correctIndex":0},{"id":"new-30","question":"For a chiral molecule, what is the relationship between its two enantiomers in an achiral environment?","topic":"Stereochemistry","level":"Undergraduate","type":"MCQ","difficulty":"Medium","answer":"Enantiomers have the same physical properties in an achiral environment, except that they rotate plane-polarised light by equal magnitudes in opposite directions.","origin":"ChemAtlas original practice","options":["They have identical boiling points and equal, opposite optical rotations","They have different molecular formulas","They always react at different rates with achiral reagents","They have different connectivity"],"correctIndex":0},{"id":"new-31","question":"Which oxide is most strongly basic among the following at room temperature?","topic":"Inorganic chemistry","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Sodium oxide is a strongly basic metal oxide and reacts with water to form NaOH. Al₂O₃ is amphoteric, while SiO₂ and SO₃ are acidic oxides.","origin":"ChemAtlas original practice","options":["Na₂O","Al₂O₃","SiO₂","SO₃"],"correctIndex":0},{"id":"new-32","question":"Which element has the highest first ionisation energy among Li, Be, B and C?","topic":"Inorganic chemistry","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"First ionisation energy generally increases across Period 2. Carbon has a higher first ionisation energy than Li, Be and B.","origin":"ChemAtlas original practice","options":["Li","Be","B","C"],"correctIndex":3},{"id":"new-33","question":"What is the coordination number of cobalt in [Co(en)₃]³⁺, where en is a bidentate ligand?","topic":"Coordination chemistry","level":"Undergraduate","type":"MCQ","difficulty":"Medium","answer":"Each ethylenediamine (en) ligand binds through two donor atoms. Three bidentate ligands provide six coordination sites.","origin":"ChemAtlas original practice","options":["3","4","6","8"],"correctIndex":2},{"id":"new-34","question":"Which geometry is commonly associated with a coordination number of 4 in complexes?","topic":"Coordination chemistry","level":"Undergraduate","type":"MCQ","difficulty":"Medium","answer":"Four-coordinate complexes commonly adopt tetrahedral or square-planar geometries, depending on the metal ion, ligand field and electronic configuration.","origin":"ChemAtlas original practice","options":["Linear only","Tetrahedral or square planar","Trigonal bipyramidal only","Octahedral only"],"correctIndex":1},{"id":"new-35","question":"In thin-layer chromatography, a compound with a larger Rf value under the same conditions has generally travelled how far relative to the solvent front?","topic":"Analytical chemistry","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Rf is the distance travelled by the compound divided by the distance travelled by the solvent front. A larger Rf means a larger fraction of that distance.","origin":"ChemAtlas original practice","options":["A smaller fraction of the solvent-front distance","A larger fraction of the solvent-front distance","Exactly twice the solvent-front distance","A distance unrelated to the solvent front"],"correctIndex":1},{"id":"new-36","question":"Which technique is most directly used to identify functional groups from characteristic bond vibrations?","topic":"Analytical chemistry","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"Infrared spectroscopy measures absorption associated with molecular vibrations. Characteristic absorption bands help identify functional groups.","origin":"ChemAtlas original practice","options":["Infrared spectroscopy","Mass spectrometry","Flame photometry","Paper chromatography"],"correctIndex":0},{"id":"new-37","question":"Which level of protein structure is primarily determined by the amino-acid sequence?","topic":"Biochemistry","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"Primary structure is the linear sequence of amino-acid residues linked by peptide bonds. Higher levels describe folding and subunit organisation.","origin":"ChemAtlas original practice","options":["Primary structure","Secondary structure","Tertiary structure","Quaternary structure"],"correctIndex":0},{"id":"new-38","question":"Which base is present in RNA in place of thymine?","topic":"Biochemistry","level":"Secondary","type":"MCQ","difficulty":"Easy","answer":"RNA normally uses uracil (U) instead of thymine (T). Uracil pairs with adenine in RNA.","origin":"ChemAtlas original practice","options":["Cytosine","Uracil","Guanine","Adenine"],"correctIndex":1},{"id":"new-39","question":"A nuclide has a half-life of 8 hours. What fraction of the original nuclei remains after 24 hours?","topic":"Nuclear chemistry","level":"Higher secondary","type":"MCQ","difficulty":"Medium","answer":"Twenty-four hours is three half-lives. The remaining fraction is (1/2)³ = 1/8.","origin":"ChemAtlas original practice","options":["1/2","1/4","1/8","1/16"],"correctIndex":2},{"id":"new-40","question":"Which particle is emitted in beta-minus decay?","topic":"Nuclear chemistry","level":"Higher secondary","type":"MCQ","difficulty":"Easy","answer":"In beta-minus decay, a neutron changes into a proton, emitting an electron and an electron antineutrino. The emitted electron is the beta-minus particle.","origin":"ChemAtlas original practice","options":["A helium-4 nucleus","An electron","A positron","A proton"],"correctIndex":1}];
 const normalizeQuestionStem = value => String(value || "").normalize("NFKC").toLocaleLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
-const usedQuestionStems = new Set(initialQuestions.map(q=>normalizeQuestionStem(q.question)));
-const extraQuestions = existingExtraQuestions.concat(window.ChemAtlasNewQuestions || []).filter(q=>{
+const normalizeQuestionOption = value => String(value == null ? "" : value).normalize("NFKC").toLocaleLowerCase().replace(/\s+/g," ").trim();
+function questionQualityIssue(q) {
+  if (!q || !String(q.question || "").trim()) return "missing question text";
+  if (!Array.isArray(q.options) || q.options.length !== 4) return "not exactly four options";
+  const choices = q.options.map(normalizeQuestionOption);
+  if (choices.some(choice => !choice)) return "an empty option";
+  if (new Set(choices).size !== 4) return "duplicate options";
+  if (!Number.isInteger(q.correctIndex) || q.correctIndex < 0 || q.correctIndex > 3) return "invalid answer key";
+  if (!String(q.answer || "").trim()) return "missing explanation";
+  if (choices.some(choice => choice === "a definition from another chemistry topic" || choice === "a different chemical quantity" || choice === "your saved answer")) return "placeholder distractors";
+  return "";
+}
+let questionQualityExcluded = 0;
+const usedQuestionStems = new Set();
+const validInitialQuestions = initialQuestions.filter(q => {
+  const issue = questionQualityIssue(q);
   const key = normalizeQuestionStem(q.question);
-  if (!key || usedQuestionStems.has(key)) return false;
+  if (issue || !key || usedQuestionStems.has(key)) { questionQualityExcluded++; return false; }
+  usedQuestionStems.add(key);
+  return true;
+});
+const extraQuestions = existingExtraQuestions.concat(window.ChemAtlasNewQuestions || []).filter(q => {
+  const issue = questionQualityIssue(q);
+  const key = normalizeQuestionStem(q.question);
+  if (issue || !key || usedQuestionStems.has(key)) { questionQualityExcluded++; return false; }
   usedQuestionStems.add(key);
   return true;
 });
 const $ = id => document.getElementById(id);
 const safeRead = (key, fallback) => { try { const v = JSON.parse(localStorage.getItem(key)); return v == null ? fallback : v; } catch (_) { return fallback; } };
-let userQuestions = safeRead("chematlas_user_questions_v2", []);
-if (!Array.isArray(userQuestions)) userQuestions = [];
+let reviewQuestions = safeRead("chematlas_questions_needs_review_v1", []);
+if (!Array.isArray(reviewQuestions)) reviewQuestions = [];
+let userQuestionsRaw = safeRead("chematlas_user_questions_v2", []);
+if (!Array.isArray(userQuestionsRaw)) userQuestionsRaw = [];
+let localMigrationPending = false;
 const legacy = safeRead("chematlas_questions", []);
-if (Array.isArray(legacy) && legacy.length && !userQuestions.length) {
-  userQuestions = legacy.filter(Array.isArray).map((q,i)=>({id:"legacy-"+i,question:String(q[0]||""),topic:String(q[1]||topics[0][0]),level:String(q[2]||"Higher secondary"),type:String(q[3]||"Conceptual"),difficulty:"Medium",answer:"User-added question imported from the earlier version. Add an explanation by editing your local library in a future update.",origin:"Earlier local question"}));
+if (Array.isArray(legacy) && legacy.length && !safeRead("chematlas_legacy_review_migrated_v1", false)) {
+  reviewQuestions = reviewQuestions.concat(legacy.filter(Array.isArray).map((q,i)=>({id:"legacy-"+i,question:String(q[0]||""),topic:String(q[1]||topics[0][0]),level:String(q[2]||"Higher secondary"),type:String(q[3]||"Conceptual"),reviewReason:"Legacy contribution did not contain four answer choices.",original:q})));
+  localMigrationPending = true;
 }
-userQuestions = userQuestions.map((q,i)=>{
-  if (Array.isArray(q.options) && q.options.length===4 && Number.isInteger(q.correctIndex)) return q;
-  const correct = String(q.answer||"Your saved answer").split(/(?<=[.!?])\s+/)[0].slice(0,180);
-  return {...q, options:[correct||"Your saved answer","A definition from another chemistry topic","A different chemical quantity","None of these options"], correctIndex:0};
-});
-userQuestions = userQuestions.filter(q=>{
-  const key = normalizeQuestionStem(q.question);
-  if (!key || usedQuestionStems.has(key)) return false;
+let userQuestions = [];
+userQuestionsRaw.forEach(q => {
+  const issue = questionQualityIssue(q);
+  const key = normalizeQuestionStem(q && q.question);
+  if (issue || !key || usedQuestionStems.has(key)) {
+    reviewQuestions.push({...q, reviewReason: issue || "Duplicate question stem"});
+    questionQualityExcluded++;
+    localMigrationPending = true;
+    return;
+  }
   usedQuestionStems.add(key);
-  return true;
+  userQuestions.push(q);
 });
-let allQuestions = initialQuestions.concat(extraQuestions, userQuestions);
+let allQuestions = validInitialQuestions.concat(extraQuestions, userQuestions);
 let saved = safeRead("chematlas_saved_v2", []);
 if (!Array.isArray(saved)) saved = [];
 let currentPage = 1;
@@ -218,8 +245,31 @@ function escapeHTML(value) {
   return String(value == null ? "" : value).replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
 }
 function storeLocal() {
-  localStorage.setItem("chematlas_user_questions_v2", JSON.stringify(userQuestions));
-  localStorage.setItem("chematlas_saved_v2", JSON.stringify(saved));
+  try {
+    localStorage.setItem("chematlas_user_questions_v2", JSON.stringify(userQuestions));
+    localStorage.setItem("chematlas_saved_v2", JSON.stringify(saved));
+    localStorage.setItem("chematlas_questions_needs_review_v1", JSON.stringify(reviewQuestions));
+    if (localMigrationPending) localStorage.setItem("chematlas_legacy_review_migrated_v1", "true");
+    return true;
+  } catch (error) {
+    console.warn("ChemAtlas could not persist local changes:", error);
+    return false;
+  }
+}
+function setSubmitFeedback(message, isError) {
+  const el = $("submitFeedback");
+  if (!el) return;
+  el.textContent = message;
+  el.style.color = isError ? "var(--amber)" : "var(--muted)";
+}
+function exportLocalQuestions() {
+  const payload = {format:"ChemAtlas local contributions",version:1,exportedAt:new Date().toISOString(),questions:userQuestions,needsReview:reviewQuestions};
+  const blob = new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const link = document.createElement("a");
+  link.href = url; link.download = "chematlas-local-contributions.json";
+  document.body.appendChild(link); link.click(); link.remove(); URL.revokeObjectURL(url);
+  setSubmitFeedback("Export created. Keep this JSON file as a backup of your local contributions and review archive.",false);
 }
 let currentTheoryTopic = "Atomic structure";
 let activeTheoryLesson = null;
@@ -227,9 +277,12 @@ let theoryCheckAnswered = false;
 function getTheoryLesson(topic) { return (window.ChemAtlasLessons || []).find(lesson=>lesson.topic===topic); }
 function renderTheoryNav() {
   const term = $("theorySearch").value.trim().toLowerCase();
-  const lessons = (window.ChemAtlasLessons || []).filter(lesson =>
+  const allLessons = window.ChemAtlasLessons || [];
+  const lessons = allLessons.filter(lesson =>
     !term || [lesson.topic,lesson.intro,...lesson.objectives,...lesson.sections.map(x=>x.title)].join(" ").toLowerCase().includes(term)
   );
+  $("theoryCount").textContent = allLessons.length + (allLessons.length === 1 ? " lesson" : " lessons");
+  $("theorySideNote").textContent = allLessons.length + " lessons across core and specialist chemistry · Secondary through introductory university level.";
   $("theoryTopicList").innerHTML = lessons.map(lesson =>
     '<button type="button" class="theory-topic-button '+(lesson.topic===currentTheoryTopic?"active":"")+'" data-theory-topic="'+escapeHTML(lesson.topic)+'">'+escapeHTML(lesson.topic)+'</button>'
   ).join("") || '<div class="empty">No lesson matches that search.</div>';
@@ -253,14 +306,14 @@ function renderTheoryLesson(topic) {
   const sourceHtml=(lesson.sources||[]).map(source=>'<li><a href="'+escapeHTML(source.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(source.label)+'</a><span>'+escapeHTML(source.focus||"Further reading")+'</span></li>').join("");
   const choices=lesson.check.options.map((x,i)=>'<button type="button" class="mcq-choice" data-theory-answer="'+i+'"><span class="mcq-letter">'+optionLetters()[i]+'</span><span>'+escapeHTML(x)+'</span></button>').join("");
   $("theoryContent").innerHTML =
-    '<div class="lesson-kicker">CORE THEORY · STUDY NOTES</div>'+
+    '<div class="lesson-kicker">'+(topics.findIndex(topic=>topic[0]===lesson.topic)<20?"CORE TOPIC":"SPECIALIST TOPIC")+' · STUDY NOTES</div>'+
     '<h2 class="lesson-title">'+escapeHTML(lesson.topic)+'</h2>'+
     '<p class="lesson-intro">'+escapeHTML(lesson.intro)+'</p>'+
     '<div class="lesson-objectives"><h4>What you will learn</h4><ul>'+objectives+'</ul></div>'+
     sections+
     (formulas ? '<section class="lesson-formulas"><h4>Key equations and relationships</h4><div class="lesson-formula-grid">'+formulas+'</div></section>' : '')+
     '<section class="lesson-example"><h4>Worked scientific reasoning</h4><p class="example-prompt">'+escapeHTML(lesson.worked.prompt)+'</p><ol>'+steps+'</ol><div class="lesson-result"><strong>Conclusion:</strong> '+escapeHTML(lesson.worked.result)+'</div></section>'+
-    '<section class="lesson-mistakes"><h4>Common mistakes to avoid</h4><ul>'+mistakes+'</ul></section>'+    (sourceHtml ? '<section class="lesson-sources"><h4>Sources and further reading</h4><ul>'+sourceHtml+'</ul><p>Use these as further reading and reference checks. The lesson text above is an original explanation, not a reproduced textbook chapter.</p></section>' : '')+
+    '<section class="lesson-mistakes"><h4>Common mistakes to avoid</h4><ul>'+mistakes+'</ul></section>'+    (sourceHtml ? '<section class="lesson-sources"><h4>Sources and further reading</h4><ul>'+sourceHtml+'</ul><p>These are topic-level starting points, not claim-by-claim citations for every paragraph above. Open the source itself to verify precise definitions, equations, data and current syllabus requirements. The lesson text is original teaching material.</p></section>' : '')+
     '<section class="lesson-check"><h4>Check your understanding</h4><p class="check-question">'+escapeHTML(lesson.check.question)+'</p><div id="theoryCheckChoices" class="mcq-choices">'+choices+'</div><div id="theoryCheckFeedback" class="answerbox"></div></section>'+
     '<div class="lesson-footer"><button type="button" class="primary" data-theory-practice="'+escapeHTML(lesson.topic)+'">Practise this topic →</button><button type="button" class="quiet" data-theory-questions="'+escapeHTML(lesson.topic)+'">Browse its questions</button></div>';
 }
@@ -298,9 +351,16 @@ function renderDomains() {
   refreshPracticeTopicInfo();
 }
 function updateStats() {
-  $("statQ").textContent = allQuestions.length;
+  $("statQ").textContent = allQuestions.length.toLocaleString();
   $("statSaved").textContent = saved.length;
-  $("qCount").textContent = allQuestions.length + " questions";
+  $("qCount").textContent = allQuestions.length.toLocaleString() + " questions";
+  const qualityNotice = $("qualityNotice");
+  if (qualityNotice) {
+    qualityNotice.hidden = questionQualityExcluded === 0;
+    qualityNotice.textContent = questionQualityExcluded
+      ? questionQualityExcluded + " incomplete, malformed or duplicate entries were excluded from practice. Older local contributions needing answer choices are kept in a review archive."
+      : "";
+  }
 }
 function getFilteredQuestions() {
   const term = $("search").value.trim().toLowerCase();
@@ -444,7 +504,11 @@ document.querySelectorAll(".nav button").forEach(b=>b.addEventListener("click",(
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.go)));
 document.addEventListener("click",e=>{
   const theoryTopicButton=e.target.closest("[data-theory-topic]");
-  if(theoryTopicButton){renderTheoryLesson(theoryTopicButton.dataset.theoryTopic);return;}
+  if(theoryTopicButton){
+    if (!$("theory").classList.contains("show")) showView("theory");
+    renderTheoryLesson(theoryTopicButton.dataset.theoryTopic);
+    return;
+  }
   const theoryAnswerButton=e.target.closest("[data-theory-answer]");
   if(theoryAnswerButton){answerTheoryCheck(Number(theoryAnswerButton.dataset.theoryAnswer));return;}
   const theoryPracticeButton=e.target.closest("[data-theory-practice]");
@@ -478,16 +542,33 @@ $("addForm").addEventListener("submit",e=>{
   e.preventDefault();
   const f = new FormData(e.currentTarget);
   const q = {id:"user-"+Date.now()+"-"+Math.random().toString(36).slice(2,7),question:String(f.get("question")).trim(),options:[String(f.get("optionA")).trim(),String(f.get("optionB")).trim(),String(f.get("optionC")).trim(),String(f.get("optionD")).trim()],correctIndex:Number(f.get("correctIndex")),answer:String(f.get("answer")).trim(),topic:String(f.get("topic")),level:String(f.get("level")),type:String(f.get("type")),difficulty:String(f.get("difficulty")),origin:"User contribution"};
-  if (!q.question || !q.answer) return;
+  if (!q.question || !q.answer) { setSubmitFeedback("Enter a question and a full explanation.", true); return; }
+  if (q.answer.length < 50) { setSubmitFeedback("Please write at least 50 characters explaining the reasoning behind the correct answer.", true); return; }
+  const optionKeys = q.options.map(normalizeQuestionOption);
+  if (q.options.some(option=>!option) || new Set(optionKeys).size !== 4) {
+    setSubmitFeedback("All four options must be filled in and meaningfully distinct. Keep signs and units intact when options differ.", true);
+    return;
+  }
+  const issue = questionQualityIssue(q);
+  if (issue) { setSubmitFeedback("This question did not pass the quality checks: " + issue + ".", true); return; }
   const stemKey = normalizeQuestionStem(q.question);
   if (usedQuestionStems.has(stemKey)) {
-    alert("That question already exists in this library. Please add a different question.");
+    setSubmitFeedback("That question already exists in this library. Please add a different question.", true);
     return;
   }
   usedQuestionStems.add(stemKey);
-  userQuestions.unshift(q); allQuestions = initialQuestions.concat(extraQuestions, userQuestions); storeLocal(); e.currentTarget.reset(); currentPage=1; $("search").value=""; $("topicFilter").value=""; $("level").value=""; $("difficulty").value=""; savedFilter=false; $("savedOnly").textContent="☆ Saved only"; renderQuestions(); showView("questions");
+  userQuestions.unshift(q);
+  allQuestions = validInitialQuestions.concat(extraQuestions, userQuestions);
+  const persisted = storeLocal();
+  e.currentTarget.reset();
+  currentPage=1; $("search").value=""; $("topicFilter").value=""; $("level").value=""; $("difficulty").value="";
+  savedFilter=false; $("savedOnly").textContent="☆ Saved only";
+  renderDomains(); renderQuestions(); showView("questions");
+  setSubmitFeedback(persisted ? "Question added to this browser's local library. Export it to back it up; it has not been shared with other users." : "Question added for this session, but browser storage is unavailable. Export it before closing this tab.", !persisted);
 });
 $("theorySearch").addEventListener("input",renderTheoryNav);
+$("exportLocalQuestions").addEventListener("click",exportLocalQuestions);
+if (localMigrationPending) storeLocal();
 renderTheoryNav(); renderTheoryLesson(currentTheoryTopic);
 renderDomains(); renderCurricula(); renderQuestions(); updateStats();
 </script></body></html>
