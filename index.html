@@ -91,7 +91,7 @@
 <label>Question type<select class="field" name="type"><option>Conceptual</option><option>Numerical</option><option>Application</option><option>Mixed-topic</option></select></label>
 <label>Difficulty<select class="field" name="difficulty"><option>Easy</option><option selected>Medium</option><option>Advanced</option></select></label>
 <div class="wide"><button class="primary" type="submit">＋ Add to question bank</button></div>
-</form><div class="actions" style="margin-top:12px"><button class="secondary" type="button" id="exportLocalQuestions">Export my local questions (JSON)</button></div><p class="notice" id="submitFeedback" role="status" aria-live="polite">Your contributions are stored in this browser only. Export them to back them up or move them to another device; they are not automatically shared with other users.</p><p class="notice">Incomplete older contributions are kept in a local review archive rather than being converted into MCQs with invented answer choices.</p></div></section>
+</form><div class="actions" style="margin-top:12px"><button class="secondary" type="button" id="exportLocalQuestions">Export my local questions (JSON)</button><button class="quiet" type="button" id="importLocalQuestionsButton">Import JSON backup</button><input id="importLocalQuestionsFile" type="file" accept=".json,application/json" hidden></div><p class="notice" id="submitFeedback" role="status" aria-live="polite">Your contributions are stored in this browser only. Export them to back them up or move them to another device; they are not automatically shared with other users.</p><p class="notice">Incomplete older contributions are kept in a local review archive rather than being converted into MCQs with invented answer choices.</p></div></section>
 <p class="footnote">ChemAtlas Global · Interactive educational prototype · Check calculations and syllabus alignment before exam use.</p>
 </main></div>
 
@@ -270,6 +270,43 @@ function exportLocalQuestions() {
   link.href = url; link.download = "chematlas-local-contributions.json";
   document.body.appendChild(link); link.click(); link.remove(); setTimeout(()=>URL.revokeObjectURL(url),1000);
   setSubmitFeedback("Export created. Keep this JSON file as a backup of your local contributions and review archive.",false);
+}
+function importLocalQuestionBackup(file) {
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const payload = JSON.parse(String(reader.result || ""));
+      if (!payload || payload.format !== "ChemAtlas local contributions" || payload.version !== 1 || !Array.isArray(payload.questions)) {
+        throw new Error("This file is not a supported ChemAtlas backup.");
+      }
+      let added = 0, archived = 0, skipped = 0, serial = 0;
+      payload.questions.forEach(q => {
+        const issue = questionQualityIssue(q);
+        const key = normalizeQuestionStem(q && q.question);
+        if (issue || !key) {
+          reviewQuestions.push({...q, reviewReason: issue || "Missing question text"});
+          archived++;
+          return;
+        }
+        if (usedQuestionStems.has(key)) { skipped++; return; }
+        usedQuestionStems.add(key);
+        userQuestions.unshift({...q, id:"imported-"+Date.now()+"-"+(serial++), origin:"Imported local contribution"});
+        added++;
+      });
+      if (Array.isArray(payload.needsReview)) reviewQuestions = reviewQuestions.concat(payload.needsReview);
+      questionQualityExcluded += archived;
+      allQuestions = validInitialQuestions.concat(extraQuestions, userQuestions);
+      const persisted = storeLocal();
+      renderDomains();
+      renderQuestions();
+      showView("questions");
+      setSubmitFeedback("Import complete: "+added+" added, "+skipped+" duplicate stems skipped, "+archived+" incomplete entries moved to the review archive."+(persisted?"":" Browser storage is unavailable, so export this session before closing."), !persisted);
+    } catch (error) {
+      setSubmitFeedback("Could not import this backup: "+String(error.message || error), true);
+    }
+  };
+  reader.onerror = () => setSubmitFeedback("The selected backup file could not be read.", true);
+  reader.readAsText(file);
 }
 let currentTheoryTopic = "Atomic structure";
 let activeTheoryLesson = null;
@@ -568,6 +605,12 @@ $("addForm").addEventListener("submit",e=>{
 });
 $("theorySearch").addEventListener("input",renderTheoryNav);
 $("exportLocalQuestions").addEventListener("click",exportLocalQuestions);
+$("importLocalQuestionsButton").addEventListener("click",()=>$("importLocalQuestionsFile").click());
+$("importLocalQuestionsFile").addEventListener("change",event=>{
+  const file=event.target.files && event.target.files[0];
+  if(file) importLocalQuestionBackup(file);
+  event.target.value="";
+});
 if (localMigrationPending) storeLocal();
 renderTheoryNav(); renderTheoryLesson(currentTheoryTopic);
 renderDomains(); renderCurricula(); renderQuestions(); updateStats();
