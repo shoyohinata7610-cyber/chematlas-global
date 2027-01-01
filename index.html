@@ -457,7 +457,7 @@ function paintFeedback(containerId,answerId,q,selected) {
   const correct=selected===q.correctIndex;
   const feedback=$(answerId);
   feedback.className="answerbox open"+(correct?"":" wrong");
-  const optionReview=Array.isArray(q.optionExplanations)?'<details class="option-review"><summary>Why each option fits or does not fit</summary><ul>'+q.optionExplanations.map((why,index)=>'<li><strong>'+optionLetters()[index]+'.</strong> '+escapeHTML(why)+'</li>').join("")+'</ul></details>':"";
+  const optionReview=Array.isArray(q.optionExplanations)?'<details class="option-review"><summary>Why each option fits or does not fit</summary><ul>'+q.optionExplanations.map((why,index)=>'<li><strong>'+optionLetters()[index]+'.</strong> '+escapeHTML(why)+'</li>').join("")+'</ul></details>':'<p class="notice">This question has a correct-answer explanation, but separate explanations for each distractor are not available for this older item.</p>';
   feedback.innerHTML='<strong>'+(correct?"Correct!":"Not quite.")+'</strong> '+(correct?"You chose the right option.":"The correct option is "+optionLetters()[q.correctIndex]+".")+'<div class="answer-explanation">'+escapeHTML(q.answer||"No explanation is available.").replace(/\n/g,"<br>")+'</div>'+optionReview;
 }
 function selectDetailAnswer(index) {
