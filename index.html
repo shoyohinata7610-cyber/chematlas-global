@@ -148,6 +148,8 @@
 <script src="question-bank-additions-48.js"></script>
 <script src="question-bank-additions-49.js"></script>
 <script src="theory-content.js"></script>
+<script src="question-bank-refined.js"></script>
+<script src="theory-depth.js"></script>
 
 
 
@@ -248,6 +250,7 @@ function renderTheoryLesson(topic) {
   const formulas=(lesson.formulas||[]).map(x=>'<div class="lesson-formula"><strong>'+escapeHTML(x.name)+'</strong><code>'+escapeHTML(x.expression)+'</code><small>'+escapeHTML(x.note)+'</small></div>').join("");
   const steps=lesson.worked.steps.map(x=>'<li>'+escapeHTML(x)+'</li>').join("");
   const mistakes=lesson.mistakes.map(x=>'<li>'+escapeHTML(x)+'</li>').join("");
+  const sourceHtml=(lesson.sources||[]).map(source=>'<li><a href="'+escapeHTML(source.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHTML(source.label)+'</a><span>'+escapeHTML(source.focus||"Further reading")+'</span></li>').join("");
   const choices=lesson.check.options.map((x,i)=>'<button type="button" class="mcq-choice" data-theory-answer="'+i+'"><span class="mcq-letter">'+optionLetters()[i]+'</span><span>'+escapeHTML(x)+'</span></button>').join("");
   $("theoryContent").innerHTML =
     '<div class="lesson-kicker">CORE THEORY · STUDY NOTES</div>'+
