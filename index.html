@@ -41,20 +41,22 @@
 .lesson-check .mcq-choices{display:grid;gap:8px}
 .lesson-footer{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
 @media(max-width:820px){.theory-layout{grid-template-columns:1fr}.theory-side{position:static;max-height:none}.theory-topic-list{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
-</style></head><body><div class="shell">
+</style><link rel="stylesheet" href="professional-theme.css"></head><body><div class="shell">
 <aside class="side"><div class="brand"><div class="logo">⚗</div><div><strong>ChemAtlas Global</strong><small>Explore chemistry everywhere</small></div></div>
 <div class="navlabel">WORKSPACE</div><nav class="nav">
 <button class="active" data-view="overview"><i>◫</i>Overview</button>
 <button data-view="theory"><i>✦</i>Learn / theory</button>
 <button data-view="questions"><i>▤</i>Question bank</button>
 <button data-view="practice"><i>▶</i>Practice</button>
+<button data-view="exam"><i>▣</i>Exam studio</button>
+<button data-view="pyq"><i>▤</i>PYQ papers</button>
 <button data-view="domains"><i>⌘</i>Topic atlas</button>
 <button data-view="curricula"><i>◎</i>Curriculums</button>
 <button data-view="submit"><i>＋</i>Add question</button>
 </nav><div class="sidefoot">CHEMISTRY KNOWLEDGE HUB · v2.0</div></aside>
 <main class="main"><header class="top"><div><div class="eyebrow">THE GLOBAL CHEMISTRY KNOWLEDGE HUB</div><h1 class="h1" id="pageTitle">Explore the science.</h1><p class="sub">Browse, learn, practise and explore chemistry across levels.</p></div><div class="pill">● Interactive edition · No API key</div></header>
 
-<section class="view show" id="overview"><div class="hero"><div class="eyebrow">WELCOME TO YOUR LAB</div><h2>One question can connect an entire subject.</h2><p>Explore 95 chemistry domains, learn from structured lessons, and practise with explanations. Your saved work stays in this browser.</p><div class="actions"><button class="primary" data-go="theory">Study theory →</button><button class="secondary" data-go="questions">Explore question bank</button><button class="secondary" data-go="practice">Start practice</button></div></div>
+<section class="view show" id="overview"><div class="hero"><div class="eyebrow">WELCOME TO YOUR LAB</div><h2>One question can connect an entire subject.</h2><p>Explore 95 chemistry domains, learn from structured lessons, and practise with explanations. Your saved work stays in this browser.</p><div class="actions"><button class="primary" data-go="theory">Study theory →</button><button class="secondary" data-go="questions">Explore question bank</button><button class="secondary" data-go="practice">Start practice</button><button class="secondary" data-go="exam">Exam studio</button></div></div>
 <div class="stats"><div class="stat"><span>Questions in this library</span><b id="statQ">0</b></div><div class="stat"><span>Chemistry domains</span><b>95</b></div><div class="stat"><span>Curriculum profiles</span><b>16</b></div><div class="stat"><span>Your saved questions</span><b id="statSaved">0</b></div></div>
 <div class="sectionhead"><h3>Explore chemistry domains</h3><small>Choose a topic to filter questions</small></div><div class="grid" id="homeDomains"></div></section>
 
@@ -78,6 +80,58 @@
 <p class="notice">The library contains original practice MCQs across chemistry domains. Each question has four options and an explanation. These are practice items, not official past-paper questions.</p></section>
 
 <section class="view" id="practice"><div class="sectionhead"><div><h3>Practice mode</h3><small>Choose one topic. Every question in this session will stay in that topic.</small></div><span class="tag" id="practiceCounter">Ready</span></div><div class="practice-topic-toolbar"><label for="practiceTopicSelect">Topic to practise</label><select class="field" id="practiceTopicSelect"><option value="">Choose a chemistry topic...</option></select><button class="secondary" id="startTopic" disabled>Start topic</button><span class="practice-topic-info" id="practiceTopicInfo">Choose a topic to see how many questions are available.</span></div><div class="practicebox"><div class="eyebrow" id="practiceTopic">CHOOSE A TOPIC</div><div class="qmeta" id="practiceMeta"></div><div class="practicequestion" id="practiceQuestion">Select a topic above, then press “Start topic”.</div><div class="mcq-choices" id="practiceChoices"></div><div class="answerbox" id="practiceAnswer"></div><div class="practice-controls"><button class="secondary" id="nextQuestion" disabled>Next question →</button><button class="quiet" id="practiceSave" disabled>☆ Save</button></div></div></section>
+
+
+<section class="view" id="exam">
+ <section id="examSetup">
+  <div class="sectionhead"><div><h3>Exam studio</h3><small>Timed, scored Chemistry mocks based on published exam blueprints.</small></div><span class="tag">Adaptive mock builder</span></div>
+  <div class="exam-cards">
+   <article class="exam-card"><div class="eyebrow">ENGINEERING ENTRANCE</div><h4>JEE Main 2027</h4><div class="exam-meta">25 Chemistry questions · +4 / −1 · 100 marks</div><p>Builds a full Chemistry section from the current bank. The 55-minute section timer is a pacing suggestion; NTA's actual Paper 1 is three hours across all three subjects.</p><button class="primary" data-exam-start="jeeMain">Start JEE Main mock →</button></article>
+   <article class="exam-card"><div class="eyebrow">MEDICAL ENTRANCE</div><h4>NEET UG pattern</h4><div class="exam-meta">45 Chemistry questions · +4 / −1 · 180 marks</div><p>Uses the latest published 2026 subject pattern. NTA's 2027 bulletin is not yet available; the 45-minute Chemistry timer is a practice pacing guide.</p><button class="primary" data-exam-start="neet">Start NEET Chemistry mock →</button></article>
+   <article class="exam-card"><div class="eyebrow">MAHARASHTRA CET</div><h4>MHT-CET 2027</h4><div class="exam-meta">50 Chemistry MCQs · +1 / 0 · 50 marks</div><p>Matches the official Chemistry count and marking. The 45-minute Chemistry-only timer splits the combined Physics–Chemistry Paper II for practice.</p><button class="primary" data-exam-start="mhtcet">Start MHT-CET Chemistry mock →</button></article>
+   <article class="exam-card"><div class="eyebrow">HIGHER DIFFICULTY</div><h4>Advanced Chemistry challenge</h4><div class="exam-meta">20 questions · weighted toward advanced level</div><p>For deeper problem-solving practice. The available bank currently uses four-option, single-correct MCQs, so this is not a full JEE Advanced format replica.</p><button class="primary" data-exam-start="advancedDrill">Start advanced drill →</button></article>
+  </div>
+  <article class="card">
+   <div class="sectionhead"><div><h3>Build a custom Chemistry mock</h3><small>Choose a length and the local sampler will assemble a mixed-topic set.</small></div></div>
+   <div class="toolbar"><label for="customExamCount" class="muted">Number of questions</label><select class="field" id="customExamCount"><option value="10">10</option><option value="20" selected>20</option><option value="25">25</option><option value="30">30</option><option value="45">45</option><option value="50">50</option></select><button class="primary" id="customExamStart">Create custom mock</button></div>
+  </article>
+  <div class="grid" style="margin-top:15px">
+   <article class="card"><h4>Your recent mock tests</h4><div id="examHistory"></div></article>
+   <article class="card"><h4>Adaptive topic focus</h4><p class="muted" style="font-size:12px">After at least three responses in a topic, the sampler gives more weight to topics where your accuracy is lower.</p><div id="adaptiveSummary"></div></article>
+  </div>
+  <p class="exam-note">The first version uses the official exam blueprint plus a local, statistics-based adaptive sampler that learns from your attempts. It is not a trained machine-learning model and does not yet claim to have trained on the full PYQ archive. No API key or account is required; your history stays in this browser.</p>
+ </section>
+ <section id="examWorkspace" class="exam-workspace" hidden>
+  <div class="exam-workhead"><div><div class="eyebrow" id="examNumber">QUESTION 1</div><h3 id="examTopic">Chemistry</h3><div class="muted" id="examProgress">0 answered</div></div><div><div class="muted" style="font-size:11px">TIME LEFT</div><div class="exam-clock" id="examClock">00:00</div></div></div>
+  <div class="exam-body">
+   <div class="exam-question-panel"><div class="exam-question" id="examQuestion"></div><div id="examChoices"></div><div class="exam-controls"><button class="quiet" id="examPrev" data-exam-action="prev">← Previous</button><button class="quiet" id="examClear" data-exam-action="clear">Clear response</button><button class="secondary" id="examReviewToggle" data-exam-action="review">☆ Mark for review</button><button class="primary" id="examNext" data-exam-action="next">Next question →</button></div></div>
+   <aside class="exam-sidepanel"><h4>Question palette</h4><p class="muted" style="font-size:12px">Select a number to move to that question.</p><div class="exam-palette" id="examPalette"></div><div class="exam-legend"><span><i class="legend-dot"></i>Answered</span><span><i class="legend-dot legend-review"></i>Review</span><span><i class="legend-dot legend-empty"></i>Not answered</span></div><div class="exam-controls"><button class="primary" id="examSubmit" data-exam-action="submit">Submit mock</button></div><button class="quiet" data-exam-action="back" style="margin-top:10px;width:100%">Exit test</button></aside>
+  </div>
+ </section>
+ <section id="examResult" class="exam-result" hidden>
+  <div class="eyebrow">MOCK TEST REPORT</div><h3 id="examResultTitle">Your result</h3>
+  <div class="exam-scoreline"><div class="exam-score" id="examScore">0 / 0</div><div id="examPercent" class="muted"></div></div>
+  <div class="exam-breakdown" id="examBreakdown"></div>
+  <div class="sectionhead"><h3>Topic-wise performance</h3><small>Topics with lower accuracy appear first.</small></div><div id="examTopicResults"></div>
+  <div class="sectionhead"><h3>Question review</h3><small>Correct answers and explanations</small></div><div class="review-list" id="examAnswerReview"></div>
+  <div class="exam-controls"><button class="primary" id="examRestart" data-exam-action="restart">Back to exam studio</button></div>
+ </section>
+</section>
+
+<section class="view" id="pyq">
+ <div class="sectionhead"><div><h3>Previous-year paper library</h3><small>Open original question papers and answer resources from the exam authorities where available.</small></div><span class="tag">Source-linked archive</span></div>
+ <div class="pyq-grid">
+  <article class="pyq-card"><span class="pyq-label official">Official · NTA</span><h4>JEE Main 2026 question papers</h4><p>Official JEE Main site with 2026 B.Tech shift papers and related exam resources.</p><a href="https://jeemain.nta.nic.in/2026/" target="_blank" rel="noopener">Open JEE Main 2026 papers ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label official">Official · NTA</span><h4>JEE Main 2025 question papers</h4><p>Year-wise official question-paper page with B.Tech shift papers from both sessions.</p><a href="https://jeemain.nta.nic.in/question-papers-2025/" target="_blank" rel="noopener">Open JEE Main 2025 papers ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label official">Official · NTA</span><h4>NEET UG past papers</h4><p>NTA's searchable past-paper archive includes NEET question-paper sets. Filter by year and booklet/set where available.</p><a href="https://nta.gov.in/documents/?exam=neet&type=past-paper" target="_blank" rel="noopener">Open NTA NEET past-paper archive ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label official">Official · NTA</span><h4>NEET UG answer keys and notices</h4><p>Use the official NTA document search to find the matching answer-key notices and exam bulletins. Prefer the final key over provisional keys.</p><a href="https://nta.gov.in/exams/neet/" target="_blank" rel="noopener">Open NTA NEET exam resources ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label official">Official · IIT JAB</span><h4>JEE Advanced archive</h4><p>Past examination papers and official archive materials published by the Joint Admission Board.</p><a href="https://jeeadv.ac.in/archive.html" target="_blank" rel="noopener">Open JEE Advanced archive ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label official">Official · Maharashtra CET Cell</span><h4>MHT-CET 2027 scheme and syllabus</h4><p>Official Chemistry question count, Std XI/XII weightage, syllabus and marking scheme.</p><a href="https://cet.maharashtra.gov.in/wp-content/uploads/2026/11/Cet_2027_28.pdf" target="_blank" rel="noopener">Open MHT-CET 2027 scheme PDF ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label memory">Memory-based · Third party</span><h4>MHT-CET 2025 Chemistry paper</h4><p>A publicly shared shift paper copy. It is not an official CET Cell publication; verify any answer against reliable sources.</p><a href="https://static.zollege.in/public/image/MHT_CET_2025_April_20_Shift_1_Question_Paper_65709f009b8f20b9a88c545c269e0fd8.pdf" target="_blank" rel="noopener">Open MHT-CET 2025 shift paper ↗</a></article>
+  <article class="pyq-card"><span class="pyq-label memory">Memory-based · Third party</span><h4>MHT-CET 2024 Chemistry practice archive</h4><p>Chapter-wise recall questions grouped by reported year and shift. The provider identifies these as memory-based, not official papers.</p><a href="https://mhtcetpyq.com/papers/mht-cet-2024-chemistry-question-paper/" target="_blank" rel="noopener">Open MHT-CET 2024 Chemistry practice ↗</a></article>
+ </div>
+ <div class="card" style="margin-top:16px"><h4>How to use a PYQ with ChemAtlas</h4><p class="muted">Attempt the original paper from its source, record the questions you missed, then use the Exam Studio or topic practice to strengthen those concepts. Official CBT question papers may be available only for certain sessions/years. Third-party memory-based reconstructions can contain omissions or errors.</p><p class="exam-note">ChemAtlas links to the host sources and does not reproduce full copyrighted paper PDFs inside this website. Paper availability and answer-key status may change; check the exam authority's latest notice.</p></div>
+</section>
 
 <section class="view" id="domains"><div class="sectionhead"><div><h3>Topic atlas</h3><small>Explore the major branches of chemistry.</small></div></div><div class="grid" id="allDomains"></div></section>
 
@@ -152,6 +206,7 @@
 <script src="question-bank-daily-20270102.js"></script>
 <script src="question-bank-daily-20270102-b.js"></script>
 <script src="theory-depth.js"></script>
+<script src="exam-studio.js"></script>
 
 
 
@@ -375,7 +430,7 @@ function answerTheoryCheck(index) {
 function showView(id) {
   document.querySelectorAll(".view").forEach(el => el.classList.toggle("show", el.id === id));
   document.querySelectorAll(".nav button").forEach(el => el.classList.toggle("active", el.dataset.view === id));
-  const names = {overview:"Explore the science.",theory:"Learn chemistry.",questions:"Question bank.",practice:"Practice chemistry.",domains:"The topic atlas.",curricula:"Curriculum directory.",submit:"Contribute a question."};
+  const names = {overview:"Explore the science.",theory:"Learn chemistry.",questions:"Question bank.",practice:"Practice chemistry.",domains:"The topic atlas.",curricula:"Curriculum directory.",submit:"Contribute a question.",exam:"Exam studio.",pyq:"Previous-year papers."};
   $("pageTitle").textContent = names[id] || "ChemAtlas Global";
   if (id === "theory") { renderTheoryNav(); renderTheoryLesson(currentTheoryTopic); }
   if (id === "questions") renderQuestions();
