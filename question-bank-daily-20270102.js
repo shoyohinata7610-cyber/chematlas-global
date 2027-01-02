@@ -601,7 +601,7 @@ const candidates=[
   }
 ];
 const stop=new Set(["which","what","when","where","why","how","the","a","an","and","or","of","to","in","on","at","for","from","with","is","are","was","were","by","as","if","that","this","than","into","after","before","during","while","under","same","given","using","used","expected","most","likely","does","do","has","have","had","will","would","could","should"]);
-const norm=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/[^\\p{L}\\p{N}]+/gu," ").trim().replace(/\\s+/g," ");
+const norm=s=>String(s||"").normalize("NFKC").toLowerCase().replace(/[’‘]/g,"'").replace(/[^\p{L}\p{N}]+/gu," ").trim().replace(/\s+/g," ");
 const tokens=s=>new Set(norm(s).split(" ").filter(w=>w.length>1&&!stop.has(w)));
 const isNear=(a,b)=>{if(norm(a.question)===norm(b.question))return true;if(a.topic!==b.topic)return false;const A=tokens(a.question),B=tokens(b.question);if(A.size<5||B.size<5)return false;let n=0;for(const w of A)if(B.has(w))n++;return n/(A.size+B.size-n)>=0.84;};
 const existing=window.ChemAtlasNewQuestions||[];const accepted=[];let invalid=0,duplicate=0,nearDuplicate=0;
