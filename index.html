@@ -149,6 +149,7 @@
 <script src="question-bank-additions-49.js"></script>
 <script src="theory-content.js"></script>
 <script src="question-bank-refined.js"></script>
+<script src="question-bank-daily-20270102.js"></script>
 <script src="theory-depth.js"></script>
 
 
@@ -184,16 +185,23 @@ function questionQualityIssue(q) {
   if (choices.some(choice => choice === "a definition from another chemistry topic" || choice === "a different chemical quantity" || choice === "your saved answer")) return "placeholder distractors";
   return "";
 }
+const higherSecondaryTopics = new Set(["Atomic structure","Chemical bonding","States of matter","Thermodynamics","Chemical equilibrium","Ionic equilibrium","Redox chemistry","Electrochemistry","Chemical kinetics","Solutions","Organic foundations","Hydrocarbons","Functional groups","Reaction mechanisms","Stereochemistry","Inorganic chemistry","Coordination chemistry","Analytical chemistry","Biochemistry","Nuclear chemistry"]);
+function normalizeQuestionLevel(q) {
+  const current = String(q && q.level || "").trim();
+  if (current === "Secondary") return "Higher secondary";
+  if (["Easy","Medium","Advanced"].includes(current)) return higherSecondaryTopics.has(q && q.topic) ? "Higher secondary" : "Undergraduate";
+  return current || "Higher secondary";
+}
 let questionQualityExcluded = 0;
 const usedQuestionStems = new Set();
-const validInitialQuestions = initialQuestions.filter(q => {
+const validInitialQuestions = initialQuestions.map(q => ({...q, level: normalizeQuestionLevel(q)})).filter(q => {
   const issue = questionQualityIssue(q);
   const key = normalizeQuestionStem(q.question);
   if (issue || !key || usedQuestionStems.has(key)) { questionQualityExcluded++; return false; }
   usedQuestionStems.add(key);
   return true;
 });
-const extraQuestions = existingExtraQuestions.concat(window.ChemAtlasNewQuestions || []).filter(q => {
+const extraQuestions = existingExtraQuestions.concat(window.ChemAtlasNewQuestions || []).map(q => ({...q, level: normalizeQuestionLevel(q)})).filter(q => {
   const issue = questionQualityIssue(q);
   const key = normalizeQuestionStem(q.question);
   if (issue || !key || usedQuestionStems.has(key)) { questionQualityExcluded++; return false; }
