@@ -682,20 +682,26 @@ window.ChemAtlasNewQuestions = (window.ChemAtlasNewQuestions || []).concat(
   },
   {
     "id": "global-2521",
-    "question": "Which species is isoelectronic with neon?",
+    "question": "After acid is added to an aqueous chromate solution, its yellow colour shifts toward orange. Which equilibrium change best explains the observation?",
     "topic": "Inorganic chemistry",
     "level": "Higher secondary",
-    "type": "MCQ",
+    "type": "Conceptual reasoning",
     "difficulty": "Medium",
-    "answer": "Na⁺ has 10 electrons, the same electron count as neon.",
-    "origin": "ChemAtlas original practice — batch 1",
+    "answer": "In acidic solution, the equilibrium 2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O shifts toward dichromate as H⁺ is added. Chromate solutions are typically yellow and dichromate solutions orange. This is an acid–base equilibrium shift; chromium remains in the +6 oxidation state.",
+    "origin": "ChemAtlas original practice — duplicate replacement",
     "options": [
-      "Na⁺",
-      "neutral Na",
-      "Mg",
-      "Cl⁻"
+      "Added H⁺ shifts the chromate–dichromate equilibrium toward dichromate",
+      "Chromium(VI) is reduced completely to chromium(III) by water",
+      "Chromate ions become neutral atoms without any change in oxidation state",
+      "Added acid removes all oxygen atoms from the chromium-containing ions"
     ],
-    "correctIndex": 0
+    "correctIndex": 0,
+    "optionExplanations": [
+      "Correct. Adding H⁺ drives the chromate–dichromate equilibrium toward orange dichromate ions.",
+      "Changing from chromate to dichromate does not reduce chromium; its oxidation state remains +6.",
+      "The ions rearrange through an equilibrium reaction; chromium is not converted into neutral atoms.",
+      "Water is formed in the equilibrium expression, but acid does not remove every oxygen atom from the chromium oxyanions."
+    ]
   },
   {
     "id": "global-2522",
